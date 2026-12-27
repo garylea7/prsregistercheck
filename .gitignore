@@ -1,0 +1,8 @@
+node_modules/
+.next/
+out/
+dist/
+dist-pack/
+pack-builder/
+*.log
+.DS_Store

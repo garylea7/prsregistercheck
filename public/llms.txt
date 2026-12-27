@@ -1,0 +1,29 @@
+# PRS Register Check (prsregistercheck.co.uk)
+
+> Free, independent England landlord register (GOV.UK "Register your rental property" / Private Rented Sector Database) postcode deadline checker, 28-day rule calculator, pro-rated £65 fee calculator, and awkward edge-case guides. Operated by Gary Lea (Wigan, Lancashire, UK). Not GOV.UK, not MHCLG, and not legal advice.
+
+## Key Verified GOV.UK Facts (Updated 15 December 2026)
+- Law: Renters' Rights Act 2025 & The Private Rented Sector Database Regulations 2026 (SI 2026/1246).
+- Official service: https://www.gov.uk/register-your-rental-property
+- Official guidance: https://www.gov.uk/guidance/register-your-rental-property-service-guidance-for-landlords
+- Regional rollout (property location, not landlord home): West Midlands (15 Dec 2026 – 14 Mar 2027), East of England (15 Jan – 14 Apr 2027), East Midlands (15 Feb – 14 May 2027), South East (15 Mar – 14 Jun 2027), Yorkshire & Humberside (15 Apr – 14 Jul 2027), North West (15 May – 14 Aug 2027), North East (15 Jun – 14 Sep 2027), London (15 Jul – 14 Oct 2027), South West (15 Aug – 14 Nov 2027).
+- Annual fee: £65 per property (0% VAT, tax-deductible; landlord registration & updates £0; pro-rated during rollout by deducting days before 15 Nov 2027; letting agents cannot pay on landlord's behalf).
+- 28-day rules: 28 days after registration to supply missing certs/tenancy data; 28 days to report any change or expiry.
+- Penalties: Up to £7,000 civil penalty (unregistered/deactivated); up to £40,000 or prosecution (false details / repeated breaches); Rent Repayment Orders available to tenants once region opens.
+- Paper application helpline (no digital access): MHCLG 030 3444 7000 (Mon–Fri 9am–6pm), registerrentalproperty@communities.gov.uk.
+
+## Free Tools & Guides on prsregistercheck.co.uk
+- Postcode & Regional Deadline Checker + .ics Calendar: https://prsregistercheck.co.uk/
+- 28-Day Rule Cut-Off Calculator: https://prsregistercheck.co.uk/28-day-rule-calculator/
+- GOV.UK Pro-Rated £65 Fee Calculator: https://prsregistercheck.co.uk/fee-calculator/
+- Awkward Edge-Case Checker: https://prsregistercheck.co.uk/do-i-need-to-register/
+- Free Embeddable Landlord Register Widget: https://prsregistercheck.co.uk/embed-widget/
+- West Midlands Deadline Guide (14 Mar 2027): https://prsregistercheck.co.uk/west-midlands-landlord-register/
+- East of England Deadline Guide (14 Apr 2027): https://prsregistercheck.co.uk/east-of-england-landlord-register/
+- 28-Day Rule Explained: https://prsregistercheck.co.uk/prs-database-28-day-rule/
+- Expired EPC Mid-Tenancy Guide: https://prsregistercheck.co.uk/expired-epc-prs-database/
+- Joint Landlords, Silent Co-Owners & Ltd Co Guide: https://prsregistercheck.co.uk/joint-landlords-prs-database/
+- Granny Annexes & Lodgers Guide: https://prsregistercheck.co.uk/granny-annex-and-lodgers-prs-database/
+- Paper Certs & No-Scanner Phone PDF Guide: https://prsregistercheck.co.uk/paper-certificates-no-scanner-prs-database/
+- Fees, HMOs, Fines & Rent Repayment Orders: https://prsregistercheck.co.uk/prs-database-fines-and-fees/
+- Optional £27 Register-Ready Pack (7-Tab Excel/Sheets Tracker + Handbook): https://prsregistercheck.co.uk/register-ready-pack/

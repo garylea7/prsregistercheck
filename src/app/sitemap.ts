@@ -1,0 +1,27 @@
+import type { MetadataRoute } from "next";
+import { PRS_GUIDES } from "@/lib/guides-data";
+import { site } from "@/lib/site";
+
+export const dynamic = "force-static";
+
+export default function sitemap(): MetadataRoute.Sitemap {
+  const staticRoutes = [
+    "/",
+    "/28-day-rule-calculator/",
+    "/fee-calculator/",
+    "/do-i-need-to-register/",
+    "/register-ready-pack/",
+    "/embed-widget/",
+    "/guides/",
+  ];
+
+  const guideRoutes = PRS_GUIDES.map((g) => `/${g.slug}/`);
+  const all = [...staticRoutes, ...guideRoutes];
+
+  return all.map((route) => ({
+    url: `${site.url}${route}`,
+    lastModified: new Date("2026-12-27T12:00:00Z"),
+    changeFrequency: route === "/" ? "weekly" : "monthly",
+    priority: route === "/" ? 1.0 : 0.8,
+  }));
+}

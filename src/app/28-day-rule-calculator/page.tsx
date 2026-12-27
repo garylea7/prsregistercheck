@@ -1,0 +1,50 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { PackOfferCard } from "@/components/pack-offer-card";
+import { TwentyEightDayTool } from "@/components/twenty-eight-day-tool";
+import { site } from "@/lib/site";
+
+export const metadata: Metadata = {
+  title: { absolute: "PRS Database 28-Day Rule Calculator (Free UK Alert)" },
+  description:
+    "Calculate your exact 28-day GOV.UK landlord register cut-off for missing certificates or tenancy changes and save a free .ics alert.",
+  alternates: { canonical: "/28-day-rule-calculator/" },
+};
+
+export default function TwentyEightDayCalculatorPage() {
+  return (
+    <article className="mx-auto max-w-3xl space-y-7 px-4 py-10 sm:px-6 sm:py-14">
+      <p className="text-xs font-bold tracking-wider text-[#0F4C3A] uppercase">Free Landlord Tool · 28-Day Rule</p>
+      <h1 className="text-3xl font-extrabold tracking-tight text-[#0A2E25] sm:text-4xl">
+        England PRS Database 28-Day Rule Cut-Off Calculator
+      </h1>
+      <p className="text-sm leading-relaxed text-slate-700 sm:text-base">
+        Under GOV.UK&apos;s Register your rental property rules, you have strictly <strong>28 days</strong> to upload
+        outstanding Gas Safety, EICR, EPC, or tenancy records after initial registration — and <strong>28 days</strong>{" "}
+        to report any future change or expiry. Pick your date below to see your exact cut-off and save a free calendar
+        alert.
+      </p>
+
+      <TwentyEightDayTool />
+
+      <div className="rounded-2xl border border-slate-200 bg-white p-5 text-sm leading-relaxed text-slate-700 space-y-2">
+        <h2 className="text-lg font-bold text-[#0A2E25]">Why missing Day 28 is dangerous</h2>
+        <p>
+          GOV.UK warns that if outstanding documents are not supplied within 28 days, your property registration{" "}
+          <strong>may be deactivated</strong> — leaving a tenanted property unregistered (risking civil penalties up to{" "}
+          <strong>£7,000</strong>). Even if a letting agent is uploading records for you, the landlord stays legally
+          responsible for meeting the 28-day deadline.
+        </p>
+        <p className="text-xs text-slate-500">
+          Source:{" "}
+          <a href={site.govSources.guidance.href} target="_blank" rel="noreferrer" className="underline">
+            {site.govSources.guidance.title}
+          </a>{" "}
+          · <Link href="/prs-database-28-day-rule/" className="underline">Read full 28-day guide</Link>
+        </p>
+      </div>
+
+      <PackOfferCard compact />
+    </article>
+  );
+}

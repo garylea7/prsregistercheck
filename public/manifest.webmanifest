@@ -1,0 +1,9 @@
+{
+  "name": "PRS Register Check — England Landlord Register 2027",
+  "short_name": "PRS Check",
+  "description": "Free England landlord register (PRS Database) postcode deadline lookup, 28-day rule calculator, and £65 pro-rata fee calculator.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0A2E25",
+  "theme_color": "#0A2E25"
+}
