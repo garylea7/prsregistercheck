@@ -27,6 +27,7 @@ export default function RegisterReadyPackPage() {
     "@context": "https://schema.org",
     "@type": "Product",
     name: site.product.name,
+    image: `${site.url}/images/prs-register-ready-pack-cover-27.png`,
     description:
       "7-tab zero-macro Excel and Google Sheets PRS Database compliance tracker + plain-English Edge-Case & Smartphone Paper-Scan PDF handbook for landlords in England.",
     brand: { "@type": "Brand", name: site.name },
@@ -62,6 +63,17 @@ export default function RegisterReadyPackPage() {
       </header>
 
       <section className="rounded-2xl border-2 border-[#0F4C3A]/30 bg-white p-6 shadow-sm space-y-5">
+        <figure className="overflow-hidden rounded-xl border border-slate-200 bg-[#0A2E25]">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src="/images/prs-register-ready-pack-cover-27.png"
+            alt="England Landlord Register-Ready Pack — 7-Tab Excel and Google Sheets Tracker plus Edge-Case Handbook (£27 one-off)"
+            width={1200}
+            height={800}
+            className="h-auto w-full object-cover"
+          />
+        </figure>
+
         <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl bg-emerald-50 p-4">
           <div>
             <p className="text-lg font-extrabold text-[#0A2E25]">One-Off Download: {site.product.priceLabel}</p>

@@ -41,6 +41,6 @@ export const site = {
     priceGbp: 27,
     priceLabel: "£27 one-off",
     launchBadge: "Launch Price · £27 One-Off (Zero Subscription)",
-    checkoutUrl: process.env.NEXT_PUBLIC_PAYHIP_URL || "",
+    checkoutUrl: process.env.NEXT_PUBLIC_PAYHIP_URL || "https://payhip.com/b/rHvIY",
   },
 };
