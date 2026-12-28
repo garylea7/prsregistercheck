@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { CheckCircle2, FileSpreadsheet, ShieldCheck } from "lucide-react";
+import { CheatSheetSignupBox } from "@/components/cheat-sheet-signup-box";
+import { PackTabPreview } from "@/components/pack-tab-preview";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -100,6 +102,7 @@ export default function RegisterReadyPackPage() {
             <FileSpreadsheet className="size-5 text-[#0F4C3A]" aria-hidden="true" />
             Inside All 7 Zero-Macro Workbook Tabs
           </h2>
+          <PackTabPreview />
           <div className="grid gap-3 sm:grid-cols-2">
             {TABS.map((t) => (
               <div key={t.name} className="rounded-xl border border-slate-200 bg-slate-50/70 p-4">
@@ -131,6 +134,8 @@ export default function RegisterReadyPackPage() {
           </Link>
         </p>
       </section>
+
+      <CheatSheetSignupBox compact />
     </article>
   );
 }
