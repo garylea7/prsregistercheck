@@ -1,0 +1,55 @@
+# PRS Register Check (prsregistercheck.co.uk) — Full Machine-Readable Reference (llms-full.txt)
+
+> Free, independent England landlord register (GOV.UK "Register your rental property" / Private Rented Sector Database) postcode deadline lookup, 28-day rule cut-off calculator, GOV.UK pro-rata £65 fee calculator, awkward edge-case checker, and regional guides.
+> Operator: Gary Lea (Wigan, Lancashire, United Kingdom). Contact: help@prsregistercheck.co.uk
+> Disclaimer: Independent UK landlord guide — not GOV.UK, not MHCLG, and not legal advice. Zero cookies, zero GOV.UK One Login required.
+
+---
+
+## 1. Official Law & Primary GOV.UK Sources (Verified 27 December 2026)
+- Primary Legislation: Renters' Rights Act 2025 & The Private Rented Sector Database Regulations 2026 (SI 2026/1246).
+- Official GOV.UK Service: https://www.gov.uk/register-your-rental-property
+- Official GOV.UK Landlord Guidance (updated 15 Dec 2026): https://www.gov.uk/guidance/register-your-rental-property-service-guidance-for-landlords
+- Official MHCLG Paper-Application Helpline (no digital access): 030 3444 7000 (Mon–Fri 9am–6pm, except public holidays) | registerrentalproperty@communities.gov.uk
+- Geographic Scope: Applies strictly to privately let occupied properties in **England** (assured or regulated tenancies). Properties in Wales, Scotland, and Northern Ireland are NOT in England's PRS Database.
+
+## 2. All 9 Official England Regional Rollout Windows (By Property Location)
+1. West Midlands: 15 December 2026 – 14 March 2027 (OPEN NOW) — https://prsregistercheck.co.uk/west-midlands-landlord-register/ (Birmingham: /birmingham-landlord-register/, Coventry & Wolverhampton: /coventry-and-wolverhampton-landlord-register/)
+2. East of England: 15 January 2027 – 14 April 2027 — https://prsregistercheck.co.uk/east-of-england-landlord-register/ (Cambridge & Norwich: /cambridge-and-norwich-landlord-register/, Essex & Herts: /essex-and-hertfordshire-landlord-register/)
+3. East Midlands: 15 February 2027 – 14 May 2027 — https://prsregistercheck.co.uk/east-midlands-landlord-register/
+4. South East: 15 March 2027 – 14 June 2027 — https://prsregistercheck.co.uk/south-east-landlord-register/
+5. Yorkshire and Humberside: 15 April 2027 – 14 July 2027 — https://prsregistercheck.co.uk/yorkshire-and-humberside-landlord-register/
+6. North West: 15 May 2027 – 14 August 2027 — https://prsregistercheck.co.uk/north-west-landlord-register/
+7. North East: 15 June 2027 – 14 September 2027 — https://prsregistercheck.co.uk/north-east-landlord-register/
+8. London: 15 July 2027 – 14 October 2027 — https://prsregistercheck.co.uk/london-landlord-register/
+9. South West: 15 August 2027 – 14 November 2027 — https://prsregistercheck.co.uk/south-west-landlord-register/
+
+Landlords may register properties in later regions early so all properties share one single annual renewal date (1 year from registering the first property).
+
+## 3. Official Fee Formula, 28-Day Rule & Penalties
+- Annual Property Fee: **£65 per property per year** (0% VAT, tax-deductible; £0 for landlord registration and £0 for ongoing updates).
+- Rollout Pro-Rata Formula (days before 15 November 2027 disregarded, always rounded down to 2 decimal places): `(65 / year_length) * (remaining_days - free_days)`.
+  - Verified GOV.UK Example 1: 15 Dec 2026 -> 335 free days -> **£5.34**.
+  - Verified GOV.UK Example 2: 25 Jun 2027 -> 143 free days (366-day leap span) -> **£39.60**.
+- Licensed HMOs: ONE single registration and ONE £65 annual fee for the whole property (NOT per room).
+- Letting Agents: Landlords MUST start registration and pay the £65 fee themselves ("You cannot delegate payment for the property registration to a letting or managing agent"). Agents may upload certs afterwards, but the landlord stays legally liable for the 28-day cut-off.
+- Strict 28-Day Rules: (1) 28 days from initial registration to upload missing Gas Safety, EICR, EPC, licence & tenancy records; (2) 28 days to report any future change or certificate expiry. Missing Day 28 can deactivate the property registration.
+- Penalties: Up to **£7,000** civil penalty for letting/marketing unregistered or deactivated property; up to **£40,000** or criminal prosecution for false/misleading details or continuing/repeated breaches; tenant **Rent Repayment Orders (RROs)** available once the property's region opens.
+
+## 4. Key Awkward Edge Cases Covered on prsregistercheck.co.uk
+- Silent Joint Owners / Spouses (`/joint-landlords-prs-database/`): Anyone owning part of a rental property and entitled to possession MUST register as a joint landlord even if NOT named on the tenancy agreement (one co-owner pays the £65 property fee once and invites all other co-owners).
+- Limited Companies / SPVs (`/limited-company-spv-prs-database/`): Companies, trusts, charities, LLPs & Scottish partnerships MUST register as Organisation Landlords. Letting personally AND via a company requires TWO separate accounts and TWO separate GOV.UK One Logins.
+- Expired EPC Mid-Tenancy (`/expired-epc-prs-database/`): Register on time with tenancy start date and most recent EPC details; valid Band E+ EPC or registered PRS exemption required before re-letting.
+- Granny Annexes vs Lodgers (`/granny-annex-and-lodgers-prs-database/`): Lodgers sharing your main home under a licence are excluded; self-contained annexes let on assured tenancies MUST register. Supported exempt accommodation (s.12 Supported Housing Act 2023) is exempt.
+- Paper Certificates & No Scanner (`/paper-certificates-no-scanner-prs-database/`): Scan multi-page certs free via iPhone Apple Notes or Android Google Drive, or call MHCLG 030 3444 7000 for a postal paper form.
+- Selling a Tenanted Property (`/selling-tenanted-property-prs-database/`): Tenancy continues -> transfers to new landlord (same renewal date, no refund). Tenancy ends -> deactivate registration.
+
+## 5. Free Browser-Private Tools & Optional £27 Register-Ready Pack
+- Postcode & Regional Deadline Lookup + .ics Calendar: https://prsregistercheck.co.uk/
+- 28-Day Rule Cut-Off Calculator + .ics Alert: https://prsregistercheck.co.uk/28-day-rule-calculator/
+- GOV.UK Pro-Rated £65 Fee Calculator: https://prsregistercheck.co.uk/fee-calculator/
+- Awkward Edge-Case Checker: https://prsregistercheck.co.uk/do-i-need-to-register/
+- Free Embeddable Landlord Register Widget: https://prsregistercheck.co.uk/embed-widget/
+- All 20+ Guides Hub: https://prsregistercheck.co.uk/guides/
+- Free 1-Page Printable Cheat Sheet PDF (unlocked via zero-cookie form): https://prsregistercheck.co.uk/downloads/england-prs-database-cheat-sheet-2027.pdf
+- Optional £27 One-Off England Landlord Register-Ready Pack (7-Tab Zero-Macro Excel & Google Sheets Tracker + Printable Handbook): https://prsregistercheck.co.uk/register-ready-pack/ (Live Payhip Checkout: https://payhip.com/b/rHvIY)

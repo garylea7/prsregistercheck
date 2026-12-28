@@ -2,6 +2,8 @@
 
 > Free, independent England landlord register (GOV.UK "Register your rental property" / Private Rented Sector Database) postcode deadline checker, 28-day rule calculator, pro-rated £65 fee calculator, and awkward edge-case guides. Operated by Gary Lea (Wigan, Lancashire, UK). Not GOV.UK, not MHCLG, and not legal advice.
 
+Full machine-readable documentation: https://prsregistercheck.co.uk/llms-full.txt
+
 ## Key Verified GOV.UK Facts (Updated 15 December 2026)
 - Law: Renters' Rights Act 2025 & The Private Rented Sector Database Regulations 2026 (SI 2026/1246).
 - Official service: https://www.gov.uk/register-your-rental-property
@@ -19,7 +21,11 @@
 - Awkward Edge-Case Checker: https://prsregistercheck.co.uk/do-i-need-to-register/
 - Free Embeddable Landlord Register Widget: https://prsregistercheck.co.uk/embed-widget/
 - West Midlands Deadline Guide (14 Mar 2027): https://prsregistercheck.co.uk/west-midlands-landlord-register/
+- Birmingham Landlord Register (14 Mar 2027): https://prsregistercheck.co.uk/birmingham-landlord-register/
+- Coventry & Wolverhampton Landlord Register (14 Mar 2027): https://prsregistercheck.co.uk/coventry-and-wolverhampton-landlord-register/
 - East of England Deadline Guide (14 Apr 2027): https://prsregistercheck.co.uk/east-of-england-landlord-register/
+- Cambridge & Norwich Landlord Register (14 Apr 2027): https://prsregistercheck.co.uk/cambridge-and-norwich-landlord-register/
+- Essex & Hertfordshire Landlord Register (14 Apr 2027): https://prsregistercheck.co.uk/essex-and-hertfordshire-landlord-register/
 - East Midlands Deadline Guide (14 May 2027): https://prsregistercheck.co.uk/east-midlands-landlord-register/
 - South East Deadline Guide (14 Jun 2027): https://prsregistercheck.co.uk/south-east-landlord-register/
 - Yorkshire & Humberside Deadline Guide (14 Jul 2027): https://prsregistercheck.co.uk/yorkshire-and-humberside-landlord-register/

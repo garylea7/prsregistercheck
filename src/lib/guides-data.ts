@@ -663,6 +663,123 @@ export const PRS_GUIDES: PrsGuide[] = [
       },
     ],
   },
+  {
+    slug: "birmingham-landlord-register",
+    eyebrow: "Birmingham · West Midlands · OPEN NOW",
+    metaTitle: "Birmingham Landlord Register: 14 March 2027 PRS Deadline",
+    metaDescription:
+      "Birmingham private landlords must register occupied rentals on GOV.UK's PRS Database by 14 March 2027. Separate from Birmingham selective licensing.",
+    h1: "Birmingham Landlord Register: 14 March 2027 GOV.UK Deadline",
+    quickAnswer:
+      "Birmingham sits inside Wave 1 (West Midlands), which opened on 15 December 2026 and closes before midnight on 14 March 2027. Even if you already hold a Birmingham City Council selective or HMO licence, you MUST ALSO register yourself and each occupied property on GOV.UK's national PRS Database.",
+    sections: [
+      {
+        heading: "Birmingham City Council licensing vs GOV.UK PRS Database",
+        paragraphs: [
+          "Many Birmingham landlords (B1–B48 postcodes) already pay for Birmingham City Council's selective licensing or additional/mandatory HMO schemes and assume that covers the new national register. It does NOT — England's national Register your rental property service is a separate legal requirement under the Renters' Rights Act.",
+        ],
+        bullets: [
+          "During GOV.UK registration, you enter details of your existing Birmingham selective or HMO licence alongside Gas Safety, EICR, EPC, and tenancy details.",
+          "Licensed Birmingham HMOs pay ONE £65 annual PRS fee for the whole house (not per bedroom), pro-rated during rollout (days before 15 Nov 2027 deducted).",
+          "Silent co-owners / spouses entitled to possession must register as joint landlords even if not named on the tenancy agreement.",
+          "Missing 14 March 2027 (or missing the strict 28-day upload rule) risks civil fines up to £7,000, rising to £40,000 for repeated breaches or false details.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Does my Birmingham selective licence exempt me from the 14 March 2027 GOV.UK deadline?",
+        a: "No. Every private landlord letting occupied assured or regulated tenancies in Birmingham must register on GOV.UK by midnight on 14 March 2027 in addition to any local council licence.",
+      },
+    ],
+  },
+  {
+    slug: "coventry-and-wolverhampton-landlord-register",
+    eyebrow: "Coventry, Wolverhampton & Black Country · OPEN NOW",
+    metaTitle: "Coventry & Wolverhampton Landlord Register: 14 Mar 2027",
+    metaDescription:
+      "Coventry, Wolverhampton, Dudley, Walsall, and Sandwell landlords must register on GOV.UK's PRS Database by 14 March 2027. Fees, HMOs & rules.",
+    h1: "Coventry, Wolverhampton & Black Country Landlord Register (14 Mar 2027)",
+    quickAnswer:
+      "Occupied private rental properties in Coventry (CV), Wolverhampton (WV), Dudley (DY), Walsall (WS), and Sandwell fall inside the West Midlands Wave 1 window — open now and closing before midnight on 14 March 2027.",
+    sections: [
+      {
+        heading: "What Coventry & Black Country landlords need to watch",
+        paragraphs: [
+          "Coventry operates citywide additional HMO licensing, and many landlords across Wolverhampton, Dudley, and Walsall own through joint spouse arrangements or Limited Company SPVs. All of these must register on GOV.UK before 14 March 2027.",
+        ],
+        bullets: [
+          "HMOs in Coventry or Wolverhampton: ONE registration and ONE pro-rated £65 fee covers the whole licensed HMO.",
+          "Limited Company (SPV) + personal rentals: GOV.UK requires a separate landlord account and a separate GOV.UK One Login for each.",
+          "Letting agents cannot pay the £65 property fee for you — start registration and pay yourself, then track the 28-day upload deadline closely.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "I live outside the West Midlands but own a student let in Coventry — is my deadline 14 March 2027?",
+        a: "Yes. GOV.UK sets registration deadlines strictly by the rental property's region, not where the landlord lives.",
+      },
+    ],
+  },
+  {
+    slug: "cambridge-and-norwich-landlord-register",
+    eyebrow: "Cambridge, Norwich & East Anglia · Opens 15 Jan 2027",
+    metaTitle: "Cambridge & Norwich Landlord Register: 14 April 2027",
+    metaDescription:
+      "Cambridge, Norwich, Ipswich, and Peterborough rentals enter England's PRS Database on 15 January 2027 (deadline 14 April 2027). Full GOV.UK guide.",
+    h1: "Cambridge, Norwich & Ipswich Landlord Register (15 Jan – 14 Apr 2027)",
+    quickAnswer:
+      "Rental properties across Cambridgeshire (CB, PE), Norfolk (NR), and Suffolk (IP) are in East of England (Wave 2). Registration opens on 15 January 2027 and closes before midnight on 14 April 2027 — and GOV.UK allows you to register early.",
+    sections: [
+      {
+        heading: "Preparing your East Anglia portfolio before 15 January 2027",
+        paragraphs: [
+          "University cities like Cambridge and Norwich have high numbers of student HMOs, self-contained annexes, and older terraced homes with historic EPCs — all common PRS Database edge cases.",
+        ],
+        bullets: [
+          "Check border postcodes (such as PE around Lincolnshire/East Midlands) using GOV.UK's local council finder.",
+          "Self-contained granny annexes let on assured tenancies must be registered separately; lodgers sharing your own home under a licence are excluded.",
+          "Expired EPC mid-tenancy? Register on time with your tenancy start date and most recent EPC details (remember Band E+ or exemption is needed on new lets).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How much will registration cost in Cambridge or Norwich on 15 January 2027?",
+        a: "GOV.UK deducts free rollout days before 15 November 2027, making a 15 January 2027 registration approximately £10.86 per property for Year 1 (check exact pennies in our free Fee Calculator).",
+      },
+    ],
+  },
+  {
+    slug: "essex-and-hertfordshire-landlord-register",
+    eyebrow: "Essex, Herts & Beds · Opens 15 Jan 2027",
+    metaTitle: "Essex & Hertfordshire Landlord Register: 14 April 2027",
+    metaDescription:
+      "Essex, Hertfordshire, and Bedfordshire rentals enter England's PRS Database on 15 January 2027 (deadline 14 April 2027). Boundary & London tips.",
+    h1: "Essex, Hertfordshire & Bedfordshire Landlord Register (14 Apr 2027)",
+    quickAnswer:
+      "Occupied rentals in Essex (CM, CO, SS), Hertfordshire (AL, SG, WD), and Bedfordshire (LU, MK/Bedford) sit in East of England (Wave 2): opening 15 January 2027 and closing before midnight on 14 April 2027.",
+    sections: [
+      {
+        heading: "Outer London border postcode warning (RM, IG, EN, WD, HA)",
+        paragraphs: [
+          "Properties in Essex and Hertfordshire commuter towns often carry London-border postcodes (such as RM, IG, EN, or WD). Whether your deadline is 14 April 2027 (East of England) or 14 October 2027 (London) depends strictly on which local council collects council tax for the property — check GOV.UK's council finder to be 100% certain.",
+        ],
+        bullets: [
+          "If your council is in Essex, Herts, or Beds (e.g. Chelmsford, Colchester, Southend, Watford, St Albans, Luton, Bedford), your deadline is 14 April 2027.",
+          "If your council is a London Borough (e.g. Havering, Redbridge, Enfield, Barnet), your deadline is 14 October 2027 (though you can register early).",
+          "Keep Gas Safety, EICR, EPC, freeholder/agent contacts, and tenancy start date ready so you stay well inside the strict 28-day upload window.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "My Romford or Enfield rental has an RM/EN postcode — is it East of England or London?",
+        a: "Check the property's local council on GOV.UK's local council finder. London Boroughs (like Havering or Enfield) follow London's 14 October 2027 deadline, while Essex/Hertfordshire councils (like Brentwood or Broxbourne) follow East of England's 14 April 2027 deadline.",
+      },
+    ],
+  },
 ];
 
 export function getGuideBySlug(slug: string): PrsGuide {
