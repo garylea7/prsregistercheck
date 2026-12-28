@@ -4,6 +4,7 @@ import { Calculator, Clock, FileCheck2, HelpCircle, ShieldCheck } from "lucide-r
 import { CheatSheetSignupBox } from "@/components/cheat-sheet-signup-box";
 import { PackOfferCard } from "@/components/pack-offer-card";
 import { PostcodeCheckerTool } from "@/components/postcode-checker-tool";
+import { YouTubeEmbed } from "@/components/youtube-embed";
 import { PRS_REGIONS } from "@/lib/prs-rules";
 import { site } from "@/lib/site";
 
@@ -210,6 +211,16 @@ export default function HomePage() {
 
         {/* Pack Showcase */}
         <PackOfferCard />
+
+        {/* Live 83-Second Video Explainer with VideoObject Schema */}
+        <YouTubeEmbed
+          videoId="fRumyai80TQ"
+          title="England Landlord Register 2027 (PRS Database): Deadlines, 28-Day Rule & £65 Fee"
+          description="83-second plain-English summary of England's new GOV.UK Register your rental property (PRS Database) rollout, all 9 regional deadlines, the strict 28-day rule, silent joint owners, and pro-rated £65 fees."
+          uploadDate="2026-12-28T13:00:00Z"
+          durationIso="PT1M23S"
+          heading="Watch: England Landlord Register 2027 Explained in 83 Seconds"
+        />
 
         {/* Free 1-Page Printable PDF Email Opt-In */}
         <CheatSheetSignupBox />

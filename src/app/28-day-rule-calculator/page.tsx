@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { PackOfferCard } from "@/components/pack-offer-card";
 import { TwentyEightDayTool } from "@/components/twenty-eight-day-tool";
+import { YouTubeEmbed } from "@/components/youtube-embed";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -43,6 +44,15 @@ export default function TwentyEightDayCalculatorPage() {
           · <Link href="/prs-database-28-day-rule/" className="underline">Read full 28-day guide</Link>
         </p>
       </div>
+
+      <YouTubeEmbed
+        videoId="fRumyai80TQ"
+        title="England Landlord Register 2027 (PRS Database): Deadlines, 28-Day Rule & £65 Fee"
+        description="83-second plain-English summary covering England's strict 28-day PRS Database rule, regional deadlines, silent joint owners, and £65 pro-rated fees."
+        uploadDate="2026-12-28T13:00:00Z"
+        durationIso="PT1M23S"
+        heading="Watch: The 28-Day Rule & Regional Deadlines in 83 Seconds"
+      />
 
       <PackOfferCard compact />
     </article>
