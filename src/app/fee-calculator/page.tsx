@@ -4,9 +4,9 @@ import { PackOfferCard } from "@/components/pack-offer-card";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: { absolute: "England Landlord Register £65 Pro-Rated Fee Calculator" },
+  title: { absolute: "Landlord Registration Fee England (£65 Tax Deductible?)" },
   description:
-    "Calculate your exact GOV.UK pro-rated first-year PRS Database fee (£65/yr) during the 2026–2027 England regional rollout.",
+    "Calculate your exact GOV.UK pro-rated £65 Register your rental property fee for 2027 — 0% VAT and tax deductible. Free UK calculator.",
   alternates: { canonical: "/fee-calculator/" },
 };
 
@@ -26,7 +26,15 @@ export default function FeeCalculatorPage() {
       <FeeCalculatorTool />
 
       <div className="rounded-2xl border border-slate-200 bg-white p-5 text-sm leading-relaxed text-slate-700 space-y-2">
-        <h2 className="text-lg font-bold text-[#0A2E25]">Verified GOV.UK Worked Examples</h2>
+        <h2 className="text-lg font-bold text-[#0A2E25]">Is the £65 landlord registration fee tax deductible?</h2>
+        <p>
+          <strong>Yes.</strong> GOV.UK&apos;s official <em>Register your rental property</em> guidance explicitly
+          confirms that the £65 annual property fee is <strong>not subject to VAT</strong> and{" "}
+          <strong>is tax-deductible</strong> as an allowable property expense when you complete your UK Self Assessment
+          or Making Tax Digital tax return.
+        </p>
+
+        <h2 className="pt-2 text-lg font-bold text-[#0A2E25]">Verified GOV.UK Worked Examples</h2>
         <ul className="list-disc space-y-1 pl-5">
           <li><strong>15 December 2026:</strong> 335 free days → <code>(£65 / 365) × 30</code> = <strong>£5.34</strong> (rounded down)</li>
           <li><strong>25 June 2027:</strong> 143 free days (366-day leap span) → <code>(£65 / 366) × 223</code> = <strong>£39.60</strong></li>

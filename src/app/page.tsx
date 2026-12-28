@@ -9,9 +9,9 @@ import { PRS_REGIONS } from "@/lib/prs-rules";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: { absolute: "England Landlord Register Checker | PRS Database 2027" },
+  title: { absolute: "Register Your Rental Property | England Landlord Check" },
   description:
-    "Check your England landlord register (PRS Database) regional deadline, pro-rated £65 fee, and 28-day update rules. Free UK guide, not GOV.UK.",
+    "Check England's GOV.UK Register your rental property (PRS Database) deadline, pro-rated £65 tax-deductible fee, lodger rules, and 28-day rule.",
   alternates: { canonical: "/" },
 };
 
@@ -21,8 +21,12 @@ const HOME_FAQS = [
     a: "The GOV.UK Register your rental property service rolls out region by region across England from 15 December 2026 (West Midlands, deadline 14 March 2027) through to 14 November 2027 (South West). Your deadline depends on where the property is located, not where you live.",
   },
   {
-    q: "How much does the England landlord register cost?",
-    a: "The annual fee is £65 per property (0% VAT, tax-deductible, and no separate fee to register as a landlord). During the 2026–2027 rollout, GOV.UK pro-rates your first-year fee by disregarding days before 15 November 2027.",
+    q: "Is the £65 landlord registration fee tax deductible?",
+    a: "Yes. GOV.UK's official Register your rental property guidance explicitly states that the £65 per-property annual fee is not subject to VAT and is tax-deductible when completing your UK tax return. During the 2026–2027 rollout, GOV.UK pro-rates your first-year fee by disregarding days before 15 November 2027.",
+  },
+  {
+    q: "Do I need to register as a landlord in England if I have a lodger?",
+    a: "No. Resident landlords taking in a lodger who shares their main home under an excluded licence do not hold an assured tenancy and are excluded from England's PRS Database. However, a self-contained granny annex let separately on an assured tenancy must be registered.",
   },
   {
     q: "What is the 28-day rule on the PRS Database?",
@@ -84,7 +88,8 @@ export default function HomePage() {
           </h1>
 
           <p className="mx-auto mt-4 max-w-2xl text-sm leading-relaxed text-emerald-100/90 sm:text-base">
-            Enter your rental property postcode below to see your exact GOV.UK regional deadline, pro-rated £65 fee,
+            Enter your rental property postcode below to check GOV.UK&apos;s{" "}
+            <strong>Register your rental property</strong> (PRS Database) deadline, pro-rated £65 tax-deductible fee,
             and free calendar reminder — zero GOV.UK One Login required.
           </p>
 
@@ -264,7 +269,9 @@ export default function HomePage() {
 
         {/* Visible FAQs */}
         <section className="space-y-3">
-          <h2 className="text-2xl font-extrabold text-[#0A2E25]">Top 5 PRS Database Questions</h2>
+          <h2 className="text-2xl font-extrabold text-[#0A2E25]">
+            Top Register Your Rental Property (PRS Database) Questions
+          </h2>
           <div className="space-y-2.5">
             {HOME_FAQS.map((item) => (
               <details key={item.q} className="rounded-2xl border border-slate-200 bg-white p-4">
