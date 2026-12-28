@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Calculator, Clock, FileCheck2, HelpCircle, ShieldCheck } from "lucide-react";
+import { CheatSheetSignupBox } from "@/components/cheat-sheet-signup-box";
 import { PackOfferCard } from "@/components/pack-offer-card";
 import { PostcodeCheckerTool } from "@/components/postcode-checker-tool";
 import { PRS_REGIONS } from "@/lib/prs-rules";
@@ -209,6 +210,9 @@ export default function HomePage() {
 
         {/* Pack Showcase */}
         <PackOfferCard />
+
+        {/* Free 1-Page Printable PDF Email Opt-In */}
+        <CheatSheetSignupBox />
 
         {/* High-Intent Edge-Case Guides Grid */}
         <section className="space-y-4">
