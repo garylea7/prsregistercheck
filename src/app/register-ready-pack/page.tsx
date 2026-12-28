@@ -3,6 +3,7 @@ import Link from "next/link";
 import { CheckCircle2, FileSpreadsheet, ShieldCheck } from "lucide-react";
 import { CheatSheetSignupBox } from "@/components/cheat-sheet-signup-box";
 import { PackTabPreview } from "@/components/pack-tab-preview";
+import { YouTubeEmbed } from "@/components/youtube-embed";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -134,6 +135,15 @@ export default function RegisterReadyPackPage() {
           </Link>
         </p>
       </section>
+
+      <YouTubeEmbed
+        videoId="sMPZFoghfpM"
+        title="England Landlord Register 2027 (PRS Database): Complete Guide to Deadlines, £65 Fee & 28-Day Rule"
+        description="Full 10-minute plain-English walkthrough of England's 9 regional deadlines, the pro-rated £65 fee, the strict 28-day rule, silent joint owners, and staying compliant without monthly subscriptions."
+        uploadDate="2026-12-28T16:22:00Z"
+        durationIso="PT10M8S"
+        heading="Watch: Full 10-Minute England Landlord Register Walkthrough"
+      />
 
       <CheatSheetSignupBox compact />
     </article>

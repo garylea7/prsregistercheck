@@ -1,10 +1,11 @@
 import Link from "next/link";
 import { CheatSheetSignupBox } from "@/components/cheat-sheet-signup-box";
 import { PackOfferCard } from "@/components/pack-offer-card";
+import { YouTubeEmbed, type YouTubeEmbedProps } from "@/components/youtube-embed";
 import type { PrsGuide } from "@/lib/guides-data";
 import { site } from "@/lib/site";
 
-export function GuidePageView({ guide }: { guide: PrsGuide }) {
+export function GuidePageView({ guide, video }: { guide: PrsGuide; video?: YouTubeEmbedProps }) {
   const schema = {
     "@context": "https://schema.org",
     "@graph": [
@@ -108,6 +109,8 @@ export function GuidePageView({ guide }: { guide: PrsGuide }) {
           </li>
         </ul>
       </section>
+
+      {video && <YouTubeEmbed {...video} />}
 
       <CheatSheetSignupBox compact />
 

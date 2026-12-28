@@ -10,5 +10,18 @@ export const metadata: Metadata = {
 };
 
 export default function Page() {
-  return <GuidePageView guide={guide} />;
+  return (
+    <GuidePageView
+      guide={guide}
+      video={{
+        videoId: "sMPZFoghfpM",
+        title: "England Landlord Register 2027 (PRS Database): Complete Guide to Deadlines, £65 Fee & 28-Day Rule",
+        description:
+          "Complete 10-minute plain-English guide covering East of England opening 15 January 2027 (deadline 14 April 2027), pro-rated £65 fees, the strict 28-day rule, and hidden GOV.UK traps.",
+        uploadDate: "2026-12-28T16:22:00Z",
+        durationIso: "PT10M8S",
+        heading: "Watch: Complete 10-Minute England Landlord Register Guide (East of England Opens 15 Jan)",
+      }}
+    />
+  );
 }
