@@ -20,10 +20,22 @@
 - Free Embeddable Landlord Register Widget: https://prsregistercheck.co.uk/embed-widget/
 - West Midlands Deadline Guide (14 Mar 2027): https://prsregistercheck.co.uk/west-midlands-landlord-register/
 - East of England Deadline Guide (14 Apr 2027): https://prsregistercheck.co.uk/east-of-england-landlord-register/
+- East Midlands Deadline Guide (14 May 2027): https://prsregistercheck.co.uk/east-midlands-landlord-register/
+- South East Deadline Guide (14 Jun 2027): https://prsregistercheck.co.uk/south-east-landlord-register/
+- Yorkshire & Humberside Deadline Guide (14 Jul 2027): https://prsregistercheck.co.uk/yorkshire-and-humberside-landlord-register/
+- North West Deadline Guide (14 Aug 2027): https://prsregistercheck.co.uk/north-west-landlord-register/
+- North East Deadline Guide (14 Sep 2027): https://prsregistercheck.co.uk/north-east-landlord-register/
+- London Deadline Guide (14 Oct 2027): https://prsregistercheck.co.uk/london-landlord-register/
+- South West Deadline Guide (14 Nov 2027): https://prsregistercheck.co.uk/south-west-landlord-register/
 - 28-Day Rule Explained: https://prsregistercheck.co.uk/prs-database-28-day-rule/
 - Expired EPC Mid-Tenancy Guide: https://prsregistercheck.co.uk/expired-epc-prs-database/
 - Joint Landlords, Silent Co-Owners & Ltd Co Guide: https://prsregistercheck.co.uk/joint-landlords-prs-database/
+- Limited Company (SPV) & Separate One Login Guide: https://prsregistercheck.co.uk/limited-company-spv-prs-database/
+- Letting Agents & £65 Payment Restriction Guide: https://prsregistercheck.co.uk/letting-agent-prs-database/
+- HMO Single-Registration (£65 Whole House) Guide: https://prsregistercheck.co.uk/hmo-landlord-register-england/
+- Selling a Tenanted Property (Transfer vs Deactivate): https://prsregistercheck.co.uk/selling-tenanted-property-prs-database/
+- Pre-Registration 8-Item Document Checklist: https://prsregistercheck.co.uk/prs-database-checklist-2027/
 - Granny Annexes & Lodgers Guide: https://prsregistercheck.co.uk/granny-annex-and-lodgers-prs-database/
 - Paper Certs & No-Scanner Phone PDF Guide: https://prsregistercheck.co.uk/paper-certificates-no-scanner-prs-database/
 - Fees, HMOs, Fines & Rent Repayment Orders: https://prsregistercheck.co.uk/prs-database-fines-and-fees/
-- Optional £27 Register-Ready Pack (7-Tab Excel/Sheets Tracker + Handbook): https://prsregistercheck.co.uk/register-ready-pack/
+- Optional £27 Register-Ready Pack (7-Tab Excel/Sheets Tracker + Handbook): https://prsregistercheck.co.uk/register-ready-pack/ (Live Payhip Checkout: https://payhip.com/b/rHvIY)

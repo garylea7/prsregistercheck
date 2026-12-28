@@ -49,6 +49,7 @@ export const PRS_REGIONS: PrsRegion[] = [
     startLabel: "15 February 2027",
     endLabel: "14 May 2027",
     keyAreas: "Nottingham, Leicester, Derby, Northampton, Lincoln, Mansfield, Chesterfield",
+    guideHref: "/east-midlands-landlord-register/",
   },
   {
     id: "south-east",
@@ -58,6 +59,7 @@ export const PRS_REGIONS: PrsRegion[] = [
     startLabel: "15 March 2027",
     endLabel: "14 June 2027",
     keyAreas: "Brighton, Reading, Oxford, Southampton, Portsmouth, Guildford, Milton Keynes, Canterbury, Maidstone, Slough, Crawley",
+    guideHref: "/south-east-landlord-register/",
   },
   {
     id: "yorkshire-and-humberside",
@@ -67,6 +69,7 @@ export const PRS_REGIONS: PrsRegion[] = [
     startLabel: "15 April 2027",
     endLabel: "14 July 2027",
     keyAreas: "Leeds, Sheffield, Bradford, York, Hull, Wakefield, Huddersfield, Doncaster, Halifax, Harrogate",
+    guideHref: "/yorkshire-and-humberside-landlord-register/",
   },
   {
     id: "north-west",
@@ -76,6 +79,7 @@ export const PRS_REGIONS: PrsRegion[] = [
     startLabel: "15 May 2027",
     endLabel: "14 August 2027",
     keyAreas: "Manchester, Liverpool, Wigan, Preston, Bolton, Warrington, Chester, Blackpool, Lancaster, Carlisle, Stockport",
+    guideHref: "/north-west-landlord-register/",
   },
   {
     id: "north-east",
@@ -85,6 +89,7 @@ export const PRS_REGIONS: PrsRegion[] = [
     startLabel: "15 June 2027",
     endLabel: "14 September 2027",
     keyAreas: "Newcastle, Sunderland, Durham, Middlesbrough, Darlington, Gateshead, Hartlepool",
+    guideHref: "/north-east-landlord-register/",
   },
   {
     id: "london",
@@ -94,6 +99,7 @@ export const PRS_REGIONS: PrsRegion[] = [
     startLabel: "15 July 2027",
     endLabel: "14 October 2027",
     keyAreas: "All 32 London Boroughs and City of London (E, EC, N, NW, SE, SW, W, WC, plus outer London boroughs)",
+    guideHref: "/london-landlord-register/",
   },
   {
     id: "south-west",
@@ -103,6 +109,7 @@ export const PRS_REGIONS: PrsRegion[] = [
     startLabel: "15 August 2027",
     endLabel: "14 November 2027",
     keyAreas: "Bristol, Bath, Exeter, Plymouth, Bournemouth, Gloucester, Swindon, Taunton, Torquay, Truro, Salisbury",
+    guideHref: "/south-west-landlord-register/",
   },
 ];
 

@@ -23,6 +23,11 @@ export default function RootLayout({
     <html lang="en-GB">
       <body className="antialiased">
         <SiteChrome>{children}</SiteChrome>
+        <script
+          data-goatcounter="https://prsregistercheck.goatcounter.com/count"
+          async
+          src="https://gc.zgo.at/count.js"
+        />
       </body>
     </html>
   );

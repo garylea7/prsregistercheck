@@ -230,6 +230,10 @@ export default function HomePage() {
               { href: "/granny-annex-and-lodgers-prs-database/", title: "Granny Annex vs Lodgers", tag: "EXEMPTIONS" },
               { href: "/paper-certificates-no-scanner-prs-database/", title: "Paper Certs & No Scanner", tag: "PRACTICAL" },
               { href: "/prs-database-fines-and-fees/", title: "£65 Fee, £7k–£40k Fines & RROs", tag: "PENALTIES" },
+              { href: "/letting-agent-prs-database/", title: "Letting Agents & £65 Ban", tag: "AGENT TRAP" },
+              { href: "/hmo-landlord-register-england/", title: "HMOs: £65 Whole House", tag: "HMO RULE" },
+              { href: "/limited-company-spv-prs-database/", title: "Ltd Co (SPV) & 2nd Login", tag: "COMPANY" },
+              { href: "/prs-database-checklist-2027/", title: "8-Item Document Checklist", tag: "CHECKLIST" },
             ].map((g) => (
               <Link
                 key={g.href}

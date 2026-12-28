@@ -305,6 +305,364 @@ export const PRS_GUIDES: PrsGuide[] = [
       },
     ],
   },
+  {
+    slug: "east-midlands-landlord-register",
+    eyebrow: "East Midlands · Opens 15 Feb 2027",
+    metaTitle: "East Midlands Landlord Register: 14 May 2027 Deadline",
+    metaDescription:
+      "East Midlands PRS Database opens 15 Feb 2027 and closes 14 May 2027 for Nottingham, Leicester, Derby, Lincoln, and Northampton rentals.",
+    h1: "East Midlands Landlord Register: 15 Feb – 14 May 2027",
+    quickAnswer:
+      "Private landlords with occupied rental properties in the East Midlands (Nottingham, Leicester, Derby, Northampton, Lincoln, Mansfield, Chesterfield) enter Wave 3 on 15 February 2027 and must register before midnight on 14 May 2027.",
+    sections: [
+      {
+        heading: "Key East Midlands dates, fees & multi-region portfolios",
+        paragraphs: [
+          "Your deadline depends strictly on the property's council area, not where you live. If you also own a West Midlands or East of England rental, GOV.UK lets you register your East Midlands properties early at the same time so all properties share one annual renewal date.",
+        ],
+        bullets: [
+          "Annual fee is £65 per property (0% VAT, tax-deductible), pro-rated during rollout (days before 15 Nov 2027 deducted).",
+          "Once registered, you have 28 days to upload any missing Gas Safety, EICR, EPC, licence, or tenancy details.",
+          "Failing to register by 14 May 2027 risks local council penalties up to £7,000 (up to £40,000 for false info or repeated breaches).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Do Nottingham or Leicester selective licensing landlords still have to register?",
+        a: "Yes. England's national GOV.UK PRS Database is separate from local council selective or HMO licensing — you must register on GOV.UK and declare any existing council licences.",
+      },
+    ],
+  },
+  {
+    slug: "south-east-landlord-register",
+    eyebrow: "South East · Opens 15 Mar 2027",
+    metaTitle: "South East Landlord Register: 14 June 2027 Deadline",
+    metaDescription:
+      "South East PRS Database opens 15 March 2027 with a 14 June 2027 deadline for Brighton, Reading, Oxford, Southampton, Kent, and Surrey lets.",
+    h1: "South East Landlord Register: 15 Mar – 14 June 2027",
+    quickAnswer:
+      "Private landlords with occupied properties across the South East (Brighton, Oxford, Reading, Southampton, Portsmouth, Guildford, Milton Keynes, Kent, Surrey, Sussex, Hampshire, Berkshire, Buckinghamshire, Oxfordshire) open on 15 March 2027 with a legal deadline of 14 June 2027.",
+    sections: [
+      {
+        heading: "Border postcodes around Greater London & South East",
+        paragraphs: [
+          "Several outer postcodes (such as KT, TW, CR, BR, DA, SL, GU, RH, TN, RG, HP, MK) sit close to regional or Greater London boundaries. Always check your property's exact local council on GOV.UK's local council finder to confirm whether your deadline is 14 June 2027 (South East) or 14 October 2027 (London).",
+        ],
+        bullets: [
+          "All joint owners entitled to possession must register as individual landlords, even if not named on the tenancy agreement.",
+          "Limited Company (SPV) landlords must register as Organisation Landlords using a separate GOV.UK One Login from any personal rentals.",
+          "You cannot ask a managing or letting agent to pay the £65 property registration fee on your behalf.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Can a South East landlord register before 15 March 2027?",
+        a: "Yes. GOV.UK allows landlords to register properties before their region's official start date, provided no property is registered after its regional end date.",
+      },
+    ],
+  },
+  {
+    slug: "yorkshire-and-humberside-landlord-register",
+    eyebrow: "Yorkshire & Humberside · Opens 15 Apr 2027",
+    metaTitle: "Yorkshire Landlord Register: 14 July 2027 Deadline",
+    metaDescription:
+      "Yorkshire and Humberside PRS Database opens 15 April 2027 (deadline 14 July 2027) for Leeds, Sheffield, York, Bradford, and Hull landlords.",
+    h1: "Yorkshire & Humberside Landlord Register: 15 Apr – 14 July 2027",
+    quickAnswer:
+      "Occupied private rentals in Yorkshire and Humberside (Leeds, Sheffield, Bradford, York, Hull, Wakefield, Huddersfield, Doncaster, Halifax, Harrogate) open for registration on 15 April 2027 and must be registered before midnight on 14 July 2027.",
+    sections: [
+      {
+        heading: "Student HMOs & multi-property landlords in Yorkshire",
+        paragraphs: [
+          "If you let student or shared HMOs in Leeds, Sheffield, or York under an HMO licence, GOV.UK confirms you submit ONE single registration and pay ONE £65 annual fee for the entire property — you do NOT register each bedroom individually.",
+        ],
+        bullets: [
+          "Pro-rated rollout fee applies until 15 November 2027 (check exact pennies in our free Fee Calculator).",
+          "Keep Gas Safety, EICR, EPC, and HMO licence details ready to avoid triggering an incomplete 28-day clock.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Do I pay £65 per student room in a Leeds or Sheffield HMO?",
+        a: "No. GOV.UK confirms licensed HMOs require one single registration and one £65 annual fee covering the whole property.",
+      },
+    ],
+  },
+  {
+    slug: "north-west-landlord-register",
+    eyebrow: "North West · Opens 15 May 2027",
+    metaTitle: "North West Landlord Register: 14 August 2027 Deadline",
+    metaDescription:
+      "North West PRS Database opens 15 May 2027 (deadline 14 August 2027) for Manchester, Liverpool, Wigan, Preston, Bolton, and Chester rentals.",
+    h1: "North West Landlord Register: 15 May – 14 August 2027",
+    quickAnswer:
+      "Landlords with occupied rental properties across the North West of England (Greater Manchester, Merseyside, Liverpool, Wigan, Preston, Bolton, Warrington, Cheshire, Lancashire, Cumbria) open on 15 May 2027 and must register before midnight on 14 August 2027.",
+    sections: [
+      {
+        heading: "What North West landlords should prepare before May 2027",
+        paragraphs: [
+          "Check Chester/Wales border postcodes (such as CH and SY) carefully: properties physically in Wales fall under Rent Smart Wales, NOT England's PRS Database. Properties physically in England must register by 14 August 2027.",
+        ],
+        bullets: [
+          "Gather current Gas Safety (CP12), 5-year EICR, most recent EPC, selective/HMO licences (e.g. Liverpool/Manchester schemes), tenancy start date, and rent.",
+          "Remember 28-day update rules: any certificate renewal, tenancy change, or rent update must be logged within 28 days (£0 fee).",
+          "Use our free £65 Pro-Rata Fee Calculator to budget your exact Year-1 cost.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Does a Liverpool or Manchester selective licence replace the GOV.UK landlord register?",
+        a: "No. England's national PRS Database is mandatory in addition to local council selective or HMO licences, and you will enter your existing licence details during registration.",
+      },
+    ],
+  },
+  {
+    slug: "north-east-landlord-register",
+    eyebrow: "North East · Opens 15 Jun 2027",
+    metaTitle: "North East Landlord Register: 14 September 2027 Deadline",
+    metaDescription:
+      "North East PRS Database opens 15 June 2027 with a 14 September 2027 deadline for Newcastle, Sunderland, Durham, and Teesside landlords.",
+    h1: "North East Landlord Register: 15 Jun – 14 September 2027",
+    quickAnswer:
+      "Private landlords with occupied properties in the North East (Newcastle, Gateshead, Sunderland, County Durham, Middlesbrough, Darlington, Hartlepool, Northumberland) open on 15 June 2027 and must register before midnight on 14 September 2027.",
+    sections: [
+      {
+        heading: "Rollout fees, 28-day rules & remote landlords",
+        paragraphs: [
+          "Many North East buy-to-let properties are owned by landlords living elsewhere in the UK or abroad and managed by local agents. GOV.UK requires YOU (the landlord) to start the registration and pay the £65 pro-rated fee directly — letting agents cannot pay on your behalf.",
+        ],
+        bullets: [
+          "You need a correspondence address in England or Wales when registering.",
+          "If you only have paper certificates or lack digital access, you can scan certs on a phone or request a postal form from MHCLG on 030 3444 7000.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "I live in London and own a rental in Newcastle — which deadline applies?",
+        a: "The North East deadline (14 September 2027) applies because GOV.UK sets deadlines strictly by the rental property's location, not the landlord's home address.",
+      },
+    ],
+  },
+  {
+    slug: "london-landlord-register",
+    eyebrow: "London · Opens 15 Jul 2027",
+    metaTitle: "London Landlord Register: 14 October 2027 Deadline",
+    metaDescription:
+      "London PRS Database opens 15 July 2027 (deadline 14 October 2027) across all 32 London Boroughs and City of London. Fees, SPVs, and rules.",
+    h1: "London Landlord Register: 15 July – 14 October 2027",
+    quickAnswer:
+      "Occupied private rental properties across all 32 London Boroughs and the City of London open for GOV.UK PRS Database registration on 15 July 2027 and must be registered before midnight on 14 October 2027.",
+    sections: [
+      {
+        heading: "Key traps catching London landlords & SPVs",
+        paragraphs: [
+          "London portfolios often involve leasehold flats, freeholders/managing agents, Limited Company SPVs, joint spouse ownership, and borough selective/additional HMO licences — all of which have explicit GOV.UK rules.",
+        ],
+        bullets: [
+          "Leasehold flats: have contact details ready for your freeholder / superior landlord and any managing agent.",
+          "Limited Company (SPV) + personal rentals: GOV.UK requires separate landlord accounts and separate GOV.UK One Logins for each entity.",
+          "Silent co-owners: spouses or co-owners entitled to possession must register as joint landlords even if not listed on the tenancy agreement.",
+          "Fee: £65/property/year (pro-rated before 15 Nov 2027; e.g. registering 15 July 2027 is pro-rated for the remaining chargeable days).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Does London's existing Rogue Landlord Checker or borough licence replace GOV.UK registration?",
+        a: "No. Every private landlord letting occupied assured or regulated tenancies in London must register on GOV.UK's national Register your rental property service by 14 October 2027.",
+      },
+    ],
+  },
+  {
+    slug: "south-west-landlord-register",
+    eyebrow: "South West · Final Wave · Opens 15 Aug 2027",
+    metaTitle: "South West Landlord Register: 14 November 2027 Deadline",
+    metaDescription:
+      "South West PRS Database opens 15 Aug 2027 (final deadline 14 Nov 2027) for Bristol, Bath, Exeter, Plymouth, Cornwall, and Devon landlords.",
+    h1: "South West Landlord Register: 15 Aug – 14 November 2027",
+    quickAnswer:
+      "South West England (Bristol, Bath, Exeter, Plymouth, Bournemouth, Gloucester, Swindon, Cornwall, Devon, Dorset, Somerset, Wiltshire) is the 9th and final regional rollout wave: opening 15 August 2027 and closing before midnight on 14 November 2027.",
+    sections: [
+      {
+        heading: "End of rollout & full £65 charging from 15 November 2027",
+        paragraphs: [
+          "15 November 2027 is the national date when every occupied private rental property in England must be registered and full £65 annual charging takes effect (no more rollout free-day deductions after 15 November 2027).",
+        ],
+        bullets: [
+          "Holiday lets vs assured tenancies: genuine short-term holiday lets are not assured tenancies, whereas standard residential lets in Devon/Cornwall/Bristol on assured tenancies MUST register.",
+          "Registering early before 14 November 2027 avoids last-minute portal queues and keeps a calm 28-day window to verify documents.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "What happens after 14 November 2027 if I still haven't registered?",
+        a: "From 15 November 2027, every region of England is past its rollout deadline. Letting an unregistered occupied property risks local council civil penalties up to £7,000 (up to £40,000 for repeated breaches or false details) plus Rent Repayment Orders.",
+      },
+    ],
+  },
+  {
+    slug: "letting-agent-prs-database",
+    eyebrow: "Agent Delegation Trap",
+    metaTitle: "Can My Letting Agent Register or Pay on the PRS Database?",
+    metaDescription:
+      "GOV.UK forbids letting agents from paying the £65 PRS Database fee for you — and landlords remain legally liable for the 28-day update rule.",
+    h1: "Can My Letting Agent Register or Pay the £65 Fee for Me?",
+    quickAnswer:
+      "No — not completely. GOV.UK states you MUST start the registration and pay the £65 property fee yourself ('You cannot delegate payment for the property registration to a letting or managing agent'). Once you have the rental property number, you can ask your agent to upload tenancy and safety records, while YOU stay legally responsible for the 28-day deadline.",
+    sections: [
+      {
+        heading: "Exactly what a letting agent CAN and CANNOT do",
+        paragraphs: [
+          "Many landlords on full-management packages assume their high-street agent will quietly handle the new GOV.UK register from start to finish. That assumption risks a £7,000 fine.",
+        ],
+        bullets: [
+          "CANNOT DO: A letting agent cannot start your landlord entry for you or pay the £65 property registration fee.",
+          "CAN DO: Once you register the property, receive your rental property number, and the property is occupied, you can ask your managing agent to upload tenancy and health & safety certificates.",
+          "WHO GETS FINED: GOV.UK is crystal clear — YOU (the landlord) remain legally responsible for ensuring the record is completed within 28 days, even when delegated to an agent.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How do I stop my letting agent accidentally missing the 28-day upload deadline?",
+        a: "Track the exact +28 day cut-off date yourself using our free 28-Day Rule Calculator (with a 7-day calendar alert) or our 7-tab Register-Ready Pack so you can chase your agent before day 28.",
+      },
+    ],
+  },
+  {
+    slug: "hmo-landlord-register-england",
+    eyebrow: "HMO Landlords · England",
+    metaTitle: "HMO Landlords & England's PRS Database (£65 Whole House)",
+    metaDescription:
+      "Licensed HMOs in England need ONE PRS Database registration and ONE £65 annual fee for the whole house — not per room. Full GOV.UK rules.",
+    h1: "HMO Landlords on England's PRS Database: One Registration Per House",
+    quickAnswer:
+      "GOV.UK explicitly confirms that if you rent out a property with an HMO licence, you make ONE single registration for the whole property (paying one £65/year fee) — you do NOT register or pay £65 for each individual room.",
+    sections: [
+      {
+        heading: "What HMO landlords need to upload",
+        paragraphs: [
+          "Your national GOV.UK PRS Database entry sits alongside (not instead of) your local council mandatory or additional HMO licence.",
+        ],
+        bullets: [
+          "Whole-property Gas Safety certificate (if gas is supplied), Electrical Safety report (EICR), and EPC.",
+          "Details of your HMO licence (or any selective/additional council licence).",
+          "Tenancy and rent details plus contact details for any managing agent or freeholder.",
+          "28-day rule: when your HMO licence renews or a certificate updates, log the change on GOV.UK within 28 days (£0 update fee).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "What if my HMO licence renewal is still sitting with the council?",
+        a: "Do not miss your region's PRS Database deadline waiting on a slow council renewal. Keep your submission receipt ready, register on time, and update the database within 28 days once the renewed licence is issued.",
+      },
+    ],
+  },
+  {
+    slug: "selling-tenanted-property-prs-database",
+    eyebrow: "Buying & Selling Rentals",
+    metaTitle: "Selling a Rental Property on England's PRS Database",
+    metaDescription:
+      "Selling a tenanted vs vacant rental in England? GOV.UK rules on transferring your PRS Database registration, renewal dates, and no refunds.",
+    h1: "Selling a Rental Property: Transferring vs Deactivating Your PRS Entry",
+    quickAnswer:
+      "If you sell a rental property with a sitting tenant (the same tenancy continues), your property registration transfers to the new landlord with the same renewal date and no refund. If the tenancy ends before completion, you should deactivate your property's registration instead.",
+    sections: [
+      {
+        heading: "Scenario 1: Selling with a sitting tenant (tenancy continues)",
+        paragraphs: [
+          "GOV.UK states that when a property is sold and the same tenancy agreement continues, the buyer (new landlord) must register themselves as a landlord, and your existing property registration transfers to them.",
+        ],
+        bullets: [
+          "The property keeps its existing annual renewal date — the new landlord does not pay £65 again until renewal.",
+          "You do NOT receive a refund of your remaining £65 fee when transferring a registration.",
+        ],
+      },
+      {
+        heading: "Scenario 2: Selling vacant (tenancy ends)",
+        paragraphs: [
+          "If the tenant moves out and the tenancy ends when you sell, GOV.UK says you should deactivate the property's registration (remembering your landlord entry is also deactivated if you have no other active properties). If the buyer later decides to rent it out, they register it fresh.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Do EPC exemptions transfer when I sell a rental property?",
+        a: "No. GOV.UK's MEES guidance confirms registered PRS EPC exemptions do NOT transfer to a new owner — the buyer must bring the property to Band E or register a new exemption.",
+      },
+    ],
+  },
+  {
+    slug: "limited-company-spv-prs-database",
+    eyebrow: "Company & SPV Landlords",
+    metaTitle: "Limited Company (SPV) Landlords on England PRS Database",
+    metaDescription:
+      "Limited Companies, SPVs, trusts, charities, and LLPs MUST register on England's PRS Database — and need a separate GOV.UK One Login.",
+    h1: "Limited Company (SPV), Trust & LLP Landlords on the PRS Database",
+    quickAnswer:
+      "Unlike Making Tax Digital for Income Tax (which excludes companies), England's PRS Database INCLUDES every Limited Company (SPV), charity, trust, LLP, and Scottish partnership renting out occupied property in England. If you also own personal rentals, GOV.UK requires a SEPARATE GOV.UK One Login for each account.",
+    sections: [
+      {
+        heading: "What an Organisation Landlord must provide on GOV.UK",
+        paragraphs: [
+          "Any team member or director can start the organisation's registration, and once registered they can add other team members to register and update properties.",
+        ],
+        bullets: [
+          "A named contact for the organisation and an England or Wales correspondence address.",
+          "Your Companies House number (if applicable) or Charity Commission number (if a charity).",
+          "Details of directors, trustees, or governing-body members where no Companies House number applies.",
+          "CRITICAL: Separate account + separate GOV.UK One Login required for EACH company you let through, AND another separate One Login if you also let properties in your personal name.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Can I use my personal GOV.UK One Login for both my personal buy-to-lets and my SPV Limited Company?",
+        a: "No. GOV.UK explicitly states: 'You must register separately for each organisation you rent out properties through. If you also rent out properties as an individual, you'll need to register yourself separately. For each account you will need a separate GOV.UK One Login.'",
+      },
+    ],
+  },
+  {
+    slug: "prs-database-checklist-2027",
+    eyebrow: "Pre-Registration Checklist",
+    metaTitle: "England PRS Database Document Checklist (2027 Landlords)",
+    metaDescription:
+      "Complete GOV.UK checklist of every document, ID, certificate, and contact detail to gather before registering on England's landlord register.",
+    h1: "Complete Pre-Registration Checklist for England's PRS Database (2027)",
+    quickAnswer:
+      "Before logging into GOV.UK One Login to register your rental property, gather 8 exact items per property so you can complete registration in one calm sitting — avoiding an incomplete 28-day clock and potential deactivation.",
+    sections: [
+      {
+        heading: "Your 8-Item GOV.UK Pre-Registration Checklist",
+        paragraphs: [
+          "Press Ctrl+P anytime to print this checklist, or track up to 25 properties automatically in our 7-tab £27 Register-Ready Excel & Google Sheets Pack.",
+        ],
+        bullets: [
+          "1. GOV.UK One Login (plus a separate One Login for each Limited Company / SPV you let through).",
+          "2. Personal or organisation details (including Companies House number / joint co-owner email addresses).",
+          "3. Property address, number of bedrooms, current occupancy status, and an England or Wales correspondence address.",
+          "4. Contact details for any managing agents, superior landlords, and freeholders.",
+          "5. Payment card, Apple Pay, or Google Pay ready for the pro-rated £65 per-property fee (paid per property; agents cannot pay).",
+          "6. Current Gas Safety record (CP12) if gas is connected + Electrical Safety report (EICR) as readable PDFs.",
+          "7. Most recent Energy Performance Certificate (EPC) details + any HMO or selective council licence details.",
+          "8. Current tenancy details including tenancy start date and rent amount.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "What if one certificate is missing right before my region's deadline?",
+        a: "Register the property and pay the fee BEFORE your regional deadline passes, then upload the missing certificate within 28 days — never miss your regional deadline waiting on one paper document.",
+      },
+    ],
+  },
 ];
 
 export function getGuideBySlug(slug: string): PrsGuide {
