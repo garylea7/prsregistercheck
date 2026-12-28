@@ -10,9 +10,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/28-day-rule-calculator/",
     "/fee-calculator/",
     "/do-i-need-to-register/",
+    "/readiness-checklist/",
     "/register-ready-pack/",
     "/embed-widget/",
     "/guides/",
+    "/faq/",
+    "/about/",
+    "/privacy/",
+    "/terms/",
   ];
 
   const guideRoutes = PRS_GUIDES.map((g) => `/${g.slug}/`);

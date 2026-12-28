@@ -19,6 +19,9 @@ Full machine-readable documentation: https://prsregistercheck.co.uk/llms-full.tx
 - 28-Day Rule Cut-Off Calculator: https://prsregistercheck.co.uk/28-day-rule-calculator/
 - GOV.UK Pro-Rated £65 Fee Calculator: https://prsregistercheck.co.uk/fee-calculator/
 - Awkward Edge-Case Checker: https://prsregistercheck.co.uk/do-i-need-to-register/
+- Interactive Readiness Score Checklist: https://prsregistercheck.co.uk/readiness-checklist/
+- 15-Question England PRS FAQ: https://prsregistercheck.co.uk/faq/
+- About, Privacy & Terms: https://prsregistercheck.co.uk/about/ | https://prsregistercheck.co.uk/privacy/ | https://prsregistercheck.co.uk/terms/
 - Free Embeddable Landlord Register Widget: https://prsregistercheck.co.uk/embed-widget/
 - West Midlands Deadline Guide (14 Mar 2027): https://prsregistercheck.co.uk/west-midlands-landlord-register/
 - Birmingham Landlord Register (14 Mar 2027): https://prsregistercheck.co.uk/birmingham-landlord-register/

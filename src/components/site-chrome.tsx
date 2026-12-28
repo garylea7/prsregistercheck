@@ -73,6 +73,7 @@ export function SiteChrome({ children }: { children: React.ReactNode }) {
                 <li><Link href="/28-day-rule-calculator/" className="hover:text-[#E8B931]">28-Day Rule Cut-Off Calculator</Link></li>
                 <li><Link href="/fee-calculator/" className="hover:text-[#E8B931]">GOV.UK Pro-Rated £65 Fee Calculator</Link></li>
                 <li><Link href="/do-i-need-to-register/" className="hover:text-[#E8B931]">Awkward Edge-Case Checker</Link></li>
+                <li><Link href="/readiness-checklist/" className="hover:text-[#E8B931]">Interactive Readiness Checklist</Link></li>
                 <li><Link href="/embed-widget/" className="hover:text-[#E8B931]">Free Embeddable Widget</Link></li>
               </ul>
             </div>
@@ -91,7 +92,12 @@ export function SiteChrome({ children }: { children: React.ReactNode }) {
 
           <div className="flex flex-wrap items-center justify-between gap-2 border-t border-white/15 pt-4 text-[11px] text-emerald-100/70">
             <span>Operated by {site.operator} · {site.location} · Contact: {site.email}</span>
-            <span>Zero cookies · Zero GOV.UK One Login required · Verified against GOV.UK ({site.checkedDate})</span>
+            <div className="flex flex-wrap items-center gap-3">
+              <Link href="/faq/" className="underline underline-offset-4 hover:text-[#E8B931]">FAQ</Link>
+              <Link href="/about/" className="underline underline-offset-4 hover:text-[#E8B931]">About</Link>
+              <Link href="/privacy/" className="underline underline-offset-4 hover:text-[#E8B931]">Privacy</Link>
+              <Link href="/terms/" className="underline underline-offset-4 hover:text-[#E8B931]">Terms</Link>
+            </div>
           </div>
         </div>
       </footer>
