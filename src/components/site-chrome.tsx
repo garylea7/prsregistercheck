@@ -36,6 +36,9 @@ export function SiteChrome({ children }: { children: React.ReactNode }) {
             <Link href="/fee-calculator/" className="text-emerald-100 hover:text-[#E8B931]">
               £65 Fee Calc
             </Link>
+            <Link href="/landlord-tax-calculator-2027/" className="text-emerald-100 hover:text-[#E8B931]">
+              2027 Tax Calc
+            </Link>
             <Link href="/do-i-need-to-register/" className="text-emerald-100 hover:text-[#E8B931]">
               Edge Cases
             </Link>
@@ -72,6 +75,7 @@ export function SiteChrome({ children }: { children: React.ReactNode }) {
                 <li><Link href="/" className="hover:text-[#E8B931]">England Postcode Deadline Lookup</Link></li>
                 <li><Link href="/28-day-rule-calculator/" className="hover:text-[#E8B931]">28-Day Rule Cut-Off Calculator</Link></li>
                 <li><Link href="/fee-calculator/" className="hover:text-[#E8B931]">GOV.UK Pro-Rated £65 Fee Calculator</Link></li>
+                <li><Link href="/landlord-tax-calculator-2027/" className="hover:text-[#E8B931]">2027/28 Landlord Tax Rise Calculator (24%/44%/49%)</Link></li>
                 <li><Link href="/do-i-need-to-register/" className="hover:text-[#E8B931]">Awkward Edge-Case Checker</Link></li>
                 <li><Link href="/readiness-checklist/" className="hover:text-[#E8B931]">Interactive Readiness Checklist</Link></li>
                 <li><Link href="/embed-widget/" className="hover:text-[#E8B931]">Free Embeddable Widget</Link></li>

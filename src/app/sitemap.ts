@@ -9,6 +9,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/",
     "/28-day-rule-calculator/",
     "/fee-calculator/",
+    "/landlord-tax-calculator-2027/",
     "/do-i-need-to-register/",
     "/readiness-checklist/",
     "/register-ready-pack/",
@@ -25,7 +26,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   return all.map((route) => ({
     url: `${site.url}${route}`,
-    lastModified: new Date("2026-12-27T12:00:00Z"),
+    lastModified: new Date("2026-12-29T12:00:00Z"),
     changeFrequency: route === "/" ? "weekly" : "monthly",
     priority: route === "/" ? 1.0 : 0.8,
   }));

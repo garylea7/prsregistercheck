@@ -7,8 +7,8 @@ export const site = {
   location: "Wigan, Lancashire, United Kingdom",
   disclaimer:
     "Independent UK landlord guide — not GOV.UK, not MHCLG, and not legal advice.",
-  checkedDate: "27 December 2026",
-  checkedIso: "2026-12-27",
+  checkedDate: "29 December 2026",
+  checkedIso: "2026-12-29",
   govSources: {
     service: {
       title: "GOV.UK: Register your rental property",
@@ -29,6 +29,14 @@ export const site = {
     epcExemptions: {
       title: "GOV.UK: Domestic private rented property minimum energy efficiency standard (EPC exemptions)",
       href: "https://www.gov.uk/guidance/domestic-private-rented-property-minimum-energy-efficiency-standard-landlord-guidance",
+    },
+    propertyTax2026: {
+      title: "GOV.UK: Income Tax — changes to tax rates for property and savings income (Budget 2026, 29 Oct 2026)",
+      href: "https://www.gov.uk/government/publications/income-tax-changes-to-tax-rates-for-property-and-savings-income",
+    },
+    propertyTax2025: {
+      title: "GOV.UK: Income Tax — changes to tax rates for property, savings and dividend income (Budget 2025)",
+      href: "https://www.gov.uk/government/publications/income-tax-changes-to-tax-rates-for-property-savings-and-dividend-income",
     },
   },
   mhclgHelpline: {
