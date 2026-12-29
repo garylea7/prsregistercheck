@@ -30,7 +30,11 @@ export default function RegisterReadyPackPage() {
     "@context": "https://schema.org",
     "@type": "Product",
     name: site.product.name,
-    image: `${site.url}/images/prs-register-ready-pack-cover-27.png`,
+    image: [
+      `${site.url}/images/prs-register-ready-pack-cover-27.png`,
+      `${site.url}/images/prs-workbook-28day-proof.png`,
+      `${site.url}/images/prs-phone-scan-3step-proof.png`,
+    ],
     description:
       "7-tab zero-macro Excel and Google Sheets PRS Database compliance tracker + plain-English Edge-Case & Smartphone Paper-Scan PDF handbook for landlords in England.",
     brand: { "@type": "Brand", name: site.name },
@@ -126,6 +130,34 @@ export default function RegisterReadyPackPage() {
             Inside All 7 Zero-Macro Workbook Tabs
           </h2>
           <PackTabPreview />
+          <div className="grid gap-4 sm:grid-cols-2">
+            <figure className="overflow-hidden rounded-xl border border-slate-200 bg-white">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src="/images/prs-workbook-28day-proof.png"
+                alt="Live visual preview of the England Landlord Register-Ready Pack 7-tab Excel and Google Sheets tracker showing 28-day rule cut-offs, RED/AMBER/GREEN alerts, and pro-rated £65 fees"
+                width={1280}
+                height={760}
+                className="h-auto w-full object-cover"
+              />
+              <figcaption className="border-t border-slate-200 bg-slate-50 px-3 py-2 text-xs text-slate-600">
+                Real 7-tab layout: auto-calculated +28-day legal cut-offs &amp; traffic-light alerts (Excel &amp; Google Sheets)
+              </figcaption>
+            </figure>
+            <figure className="overflow-hidden rounded-xl border border-slate-200 bg-white">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src="/images/prs-phone-scan-3step-proof.png"
+                alt="3-step visual guide showing England landlords how to scan paper Gas Safety and EICR certificates into GOV.UK upload-ready PDFs on iPhone or Android without a scanner"
+                width={1280}
+                height={720}
+                className="h-auto w-full object-cover"
+              />
+              <figcaption className="border-t border-slate-200 bg-slate-50 px-3 py-2 text-xs text-slate-600">
+                Included no-scanner smartphone PDF walkthrough + MHCLG paper helpline (030 3444 7000)
+              </figcaption>
+            </figure>
+          </div>
           <div className="grid gap-3 sm:grid-cols-2">
             {TABS.map((t) => (
               <div key={t.name} className="rounded-xl border border-slate-200 bg-slate-50/70 p-4">

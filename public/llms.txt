@@ -18,6 +18,7 @@ Full machine-readable documentation: https://prsregistercheck.co.uk/llms-full.tx
 - Postcode & Regional Deadline Checker + .ics Calendar: https://prsregistercheck.co.uk/
 - 28-Day Rule Cut-Off Calculator: https://prsregistercheck.co.uk/28-day-rule-calculator/
 - GOV.UK Pro-Rated £65 Fee Calculator: https://prsregistercheck.co.uk/fee-calculator/
+- 2027/28 UK Landlord Property Tax Rise Calculator (24%/44%/49% + Section 24 24% credit): https://prsregistercheck.co.uk/landlord-tax-calculator-2027/
 - Awkward Edge-Case Checker: https://prsregistercheck.co.uk/do-i-need-to-register/
 - Interactive Readiness Score Checklist: https://prsregistercheck.co.uk/readiness-checklist/
 - 15-Question England PRS FAQ: https://prsregistercheck.co.uk/faq/

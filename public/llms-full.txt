@@ -6,8 +6,9 @@
 
 ---
 
-## 1. Official Law & Primary GOV.UK Sources (Verified 27 December 2026)
+## 1. Official Law & Primary GOV.UK Sources (Verified 29 December 2026)
 - Primary Legislation: Renters' Rights Act 2025 & The Private Rented Sector Database Regulations 2026 (SI 2026/1246).
+- Property Tax Rise Legislation: Budget 2025 (Finance Act 2026) + Budget 2026 (Finance Bill 2026–27, GOV.UK 29 Oct 2026): from 6 April 2027, individual property income tax rates in England, Wales & Northern Ireland rise to 24% basic / 44% higher / 49% additional (+4pp above 2026/27's 20%/40%/45%), with Section 24 mortgage interest tax credit moving from 20% to 24% (https://www.gov.uk/government/publications/income-tax-changes-to-tax-rates-for-property-and-savings-income).
 - Official GOV.UK Service: https://www.gov.uk/register-your-rental-property
 - Official GOV.UK Landlord Guidance (updated 15 Dec 2026): https://www.gov.uk/guidance/register-your-rental-property-service-guidance-for-landlords
 - Official MHCLG Paper-Application Helpline (no digital access): 030 3444 7000 (Mon–Fri 9am–6pm, except public holidays) | registerrentalproperty@communities.gov.uk
@@ -48,6 +49,7 @@ Landlords may register properties in later regions early so all properties share
 - Postcode & Regional Deadline Lookup + .ics Calendar: https://prsregistercheck.co.uk/
 - 28-Day Rule Cut-Off Calculator + .ics Alert: https://prsregistercheck.co.uk/28-day-rule-calculator/
 - GOV.UK Pro-Rated £65 Fee Calculator: https://prsregistercheck.co.uk/fee-calculator/
+- 2027/28 UK Landlord Property Tax Rise Calculator (24%/44%/49% + Section 24 24% credit): https://prsregistercheck.co.uk/landlord-tax-calculator-2027/
 - Awkward Edge-Case Checker: https://prsregistercheck.co.uk/do-i-need-to-register/
 - Free Embeddable Landlord Register Widget: https://prsregistercheck.co.uk/embed-widget/
 - All 20+ Guides Hub: https://prsregistercheck.co.uk/guides/

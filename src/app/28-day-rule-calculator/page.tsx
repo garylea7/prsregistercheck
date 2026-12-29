@@ -28,6 +28,21 @@ export default function TwentyEightDayCalculatorPage() {
 
       <TwentyEightDayTool />
 
+      <figure className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm">
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img
+          src="/images/prs-phone-scan-3step-proof.png"
+          alt="How England landlords with paper Gas Safety and EICR certificates scan multi-page documents into GOV.UK upload-ready PDFs in 60 seconds using iPhone Notes or Android Google Drive"
+          width={1280}
+          height={720}
+          className="h-auto w-full object-cover"
+        />
+        <figcaption className="border-t border-slate-200 bg-slate-50 px-4 py-2.5 text-xs text-slate-600">
+          Have paper Gas Safety or EICR certificates and no scanner? Scan all pages into one crisp PDF on your phone
+          in 60 seconds before Day 28 — or call MHCLG&apos;s paper support line on 030 3444 7000.
+        </figcaption>
+      </figure>
+
       <div className="rounded-2xl border border-slate-200 bg-white p-5 text-sm leading-relaxed text-slate-700 space-y-2">
         <h2 className="text-lg font-bold text-[#0A2E25]">Why missing Day 28 is dangerous</h2>
         <p>
