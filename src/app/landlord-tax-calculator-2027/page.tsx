@@ -3,6 +3,7 @@ import Link from "next/link";
 import { CheatSheetSignupBox } from "@/components/cheat-sheet-signup-box";
 import { LandlordTax2027Tool } from "@/components/landlord-tax-2027-tool";
 import { PackOfferCard } from "@/components/pack-offer-card";
+import { YouTubeEmbed } from "@/components/youtube-embed";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -69,6 +70,15 @@ export default function LandlordTaxCalculator2027Page() {
       </header>
 
       <LandlordTax2027Tool />
+
+      <YouTubeEmbed
+        videoId="EJ1Qv_T1k84"
+        title="England Landlords: £7,000 Register Fine + 24%/44%/49% Tax Rise (2027)"
+        description="84-second plain-English UK landlord briefing on the two April 2027 changes colliding for England landlords: the new GOV.UK Register your rental property (PRS Database) £65 fee and 28-day rule, plus the rise to 24%, 44%, and 49% property income tax rates."
+        uploadDate="2026-12-29T13:20:00Z"
+        durationIso="PT1M24S"
+        heading="Watch: 84-Second Briefing — £7,000 Register Fine + 24%/44%/49% Tax Rise"
+      />
 
       <section className="rounded-2xl border border-slate-200 bg-white p-6 space-y-4">
         <h2 className="text-xl font-extrabold text-[#0A2E25]">
