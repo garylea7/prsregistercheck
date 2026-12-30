@@ -19,30 +19,30 @@ export function PackOfferCard({ compact = false }: { compact?: boolean }) {
       </div>
 
       <h2 className="mt-3 text-xl font-extrabold tracking-tight sm:text-2xl">
-        {site.product.name} — Stay Inside the 28-Day Rule Without Missing a Certificate
+        {site.product.name} — Now Upgraded With the Full 11-Tab Compliance Vault, Playbook PDF &amp; 9 Letters!
       </h2>
       <p className="mt-2 text-sm leading-relaxed text-emerald-100/90">
-        Free deadline checkers tell you <em>when</em> your region closes. This 7-tab UK landlord workbook and handbook
-        organises every Gas Safety, EICR, EPC, HMO licence, joint-owner invite, pro-rated £65 fee, and 28-day update
-        cut-off in one calm, zero-subscription place.
+        Free deadline checkers tell you <em>when</em> your region closes. This 5-file UK landlord bundle organises your
+        PRS Register deadlines, 28-day updates, Renters&apos; Rights Act checklists, Form 4A rent increases, EPC C 2030
+        budget, and tenant letters in one calm, zero-subscription download.
       </p>
 
       <ul className="mt-4 grid gap-2 text-xs text-emerald-50 sm:grid-cols-2 sm:text-sm">
         <li className="flex items-start gap-2">
           <CheckCircle2 className="mt-0.5 size-4 shrink-0 text-[#E8B931]" aria-hidden="true" />
-          <span>Up to 25 England properties with auto-calculated regional deadlines &amp; £65 budget</span>
+          <span><strong>11-Tab Compliance Vault (3,734 formulas)</strong> + Quick 7-Tab PRS Tracker (Excel &amp; Google Sheets)</span>
         </li>
         <li className="flex items-start gap-2">
           <CheckCircle2 className="mt-0.5 size-4 shrink-0 text-[#E8B931]" aria-hidden="true" />
-          <span>Live 28-Day Rule Cut-Off Tracker (RED/AMBER/GREEN countdowns)</span>
+          <span>Live 28-Day Rule, Gas/EICR/EPC expiry, Form 4A checker &amp; EPC C 2030 £10k cap planner</span>
         </li>
         <li className="flex items-start gap-2">
           <CheckCircle2 className="mt-0.5 size-4 shrink-0 text-[#E8B931]" aria-hidden="true" />
-          <span>Gas Safety, EICR, EPC &amp; HMO expiry tracker + silent joint-owner log</span>
+          <span><strong>10-Page Branded Compliance Playbook PDF</strong> (Section 8 grounds, Form 4A steps &amp; 20 FAQs)</span>
         </li>
         <li className="flex items-start gap-2">
           <CheckCircle2 className="mt-0.5 size-4 shrink-0 text-[#E8B931]" aria-hidden="true" />
-          <span>Plain-English Edge-Case &amp; Smartphone Paper-Scan PDF Handbook included</span>
+          <span><strong>9 Ready-to-Use Tenant Letters PDF</strong> + Awkward Edge-Case &amp; No-Scanner Phone PDF Guide</span>
         </li>
       </ul>
 

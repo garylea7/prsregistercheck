@@ -7,9 +7,9 @@ import { YouTubeEmbed } from "@/components/youtube-embed";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: { absolute: "England Landlord Register-Ready Pack (£27 One-Off)" },
+  title: { absolute: "England Landlord Register & Compliance Pack (£27)" },
   description:
-    "7-tab Excel & Google Sheets 28-day rule tracker, Gas/EICR/EPC expiry log, silent joint-owner tracker, and edge-case handbook. £27 one-off.",
+    "11-tab Compliance Vault (3,734 formulas: PRS Register, Form 4A, EPC 2030, Rent Ledger) + 7-tab PRS Tracker + Playbook PDF + 9 Letters. £27.",
   alternates: { canonical: "/register-ready-pack/" },
 };
 
@@ -36,7 +36,7 @@ export default function RegisterReadyPackPage() {
       `${site.url}/images/prs-phone-scan-3step-proof.png`,
     ],
     description:
-      "7-tab zero-macro Excel and Google Sheets PRS Database compliance tracker + plain-English Edge-Case & Smartphone Paper-Scan PDF handbook for landlords in England.",
+      "Complete v2 England Landlord Compliance Mega-Pack: 11-tab Compliance Vault (3,734 zero-macro formulas covering PRS Register, Renters' Rights Act, Form 4A, Rent Ledger & EPC C 2030) + 7-tab Quick PRS Tracker + 10-page Playbook PDF + 9 Tenant Letters Pack PDF + Smartphone Paper-Scan Handbook.",
     brand: { "@type": "Brand", name: site.name },
     offers: {
       "@type": "Offer",
@@ -169,15 +169,27 @@ export default function RegisterReadyPackPage() {
         </div>
 
         <div className="rounded-xl border border-amber-200 bg-amber-50/60 p-4 space-y-2">
-          <p className="text-sm font-extrabold text-[#0A2E25]">Also Included Inside the Instant ZIP:</p>
+          <p className="text-sm font-extrabold text-[#0A2E25]">Upgraded v2 Mega-ZIP — All 5 Files Included for £27 One-Off:</p>
           <ul className="space-y-1.5 text-xs text-slate-700 sm:text-sm">
             <li className="flex items-start gap-2">
               <CheckCircle2 className="mt-0.5 size-4 shrink-0 text-[#0F4C3A]" aria-hidden="true" />
-              <span><strong>Plain-English Awkward Edge-Case Handbook (PDF):</strong> Expired EPCs mid-tenancy, silent joint owners, granny annexes, HMOs, Ltd Co separate GOV.UK One Logins, and letting-agent liability.</span>
+              <span><strong>1. Full 11-Tab Landlord Compliance Vault (.xlsx — 3,734 verified formulas, zero macros):</strong> Traffic-light Dashboard, Properties, Tenancies (30-day deposit &amp; Info Sheet log), Compliance, 9-Region PRS Register + £65 pro-rata fee calc, EPC C 2030 Planner (£10k cap), Rent Ledger (Ground 8 3-month test), Form 4A Rent Increase Checker, and Notices Log.</span>
             </li>
             <li className="flex items-start gap-2">
               <CheckCircle2 className="mt-0.5 size-4 shrink-0 text-[#0F4C3A]" aria-hidden="true" />
-              <span><strong>No-Scanner Smartphone PDF Guide:</strong> Turn multi-page paper Gas Safety &amp; EICR certificates into crisp upload-ready PDFs on iPhone or Android in 60 seconds (plus MHCLG paper-form phone details).</span>
+              <span><strong>2. Quick 7-Tab PRS Register &amp; 28-Day Rule Tracker (.xlsx):</strong> Streamlined tracker for landlords who want a fast single-purpose PRS Database &amp; certificate expiry sheet.</span>
+            </li>
+            <li className="flex items-start gap-2">
+              <CheckCircle2 className="mt-0.5 size-4 shrink-0 text-[#0F4C3A]" aria-hidden="true" />
+              <span><strong>3. 10-Page England Landlord Compliance Playbook (Branded A4 PDF):</strong> Renters&apos; Rights Act 2025 checklist, 9-region PRS timetable, Section 8 grounds table, Form 4A 7-step procedure, EPC C 2030 guide, and 20 FAQs.</span>
+            </li>
+            <li className="flex items-start gap-2">
+              <CheckCircle2 className="mt-0.5 size-4 shrink-0 text-[#0F4C3A]" aria-hidden="true" />
+              <span><strong>4. 9 Ready-to-Use Tenant Letters Pack (Branded A4 PDF):</strong> Rent arrears Stages 1–3, Form 4A &amp; Information Sheet covering notes, tenant notice acknowledgement, 24h access notice, deposit deductions proposal, and Right to Rent follow-up + Record-of-Service block.</span>
+            </li>
+            <li className="flex items-start gap-2">
+              <CheckCircle2 className="mt-0.5 size-4 shrink-0 text-[#0F4C3A]" aria-hidden="true" />
+              <span><strong>5. Awkward Edge-Case &amp; No-Scanner Smartphone PDF Handbook:</strong> Expired EPCs mid-tenancy, silent joint owners, granny annexes, HMOs, Ltd Co separate GOV.UK One Logins, and 60-second iPhone/Android paper certificate scanning.</span>
             </li>
           </ul>
         </div>
