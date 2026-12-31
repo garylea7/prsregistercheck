@@ -200,12 +200,6 @@ export function PostcodeCheckerTool({ compact = false }: { compact?: boolean }) 
               <Calendar className="size-4 text-[#E8B931]" aria-hidden="true" />
               {icsSaved ? "Calendar Saved (.ics)!" : "Save Deadline Reminder (.ics)"}
             </button>
-            <Link
-              href="/register-ready-pack/"
-              className="inline-flex h-11 items-center rounded-xl bg-[#E8B931] px-4 text-xs font-extrabold text-[#0A2E25] hover:bg-[#f2ca52] sm:text-sm"
-            >
-              Get £27 Register-Ready Pack →
-            </Link>
             <a
               href={site.govSources.service.href}
               target="_blank"
@@ -214,6 +208,30 @@ export function PostcodeCheckerTool({ compact = false }: { compact?: boolean }) 
             >
               Official GOV.UK Service <ExternalLink className="size-3.5" aria-hidden="true" />
             </a>
+          </div>
+
+          <div className="mt-5 rounded-xl border-2 border-[#0F4C3A]/25 bg-emerald-50/60 p-4 space-y-2.5">
+            <p className="text-xs font-extrabold uppercase tracking-wide text-[#0F4C3A]">
+              Get Ready Before {activeRegion.endLabel} (Zero Monthly Subscriptions)
+            </p>
+            <p className="text-xs leading-relaxed text-slate-700 sm:text-sm">
+              Want every {activeRegion.name} deadline, certificate expiry, 28-day clock, Form 4A rent check, EPC C 2030
+              cap, and 9 tenant letters organised in 10 minutes?
+            </p>
+            <div className="flex flex-wrap items-center gap-2.5 pt-0.5">
+              <Link
+                href="/register-ready-pack/"
+                className="inline-flex h-11 items-center rounded-xl bg-[#E8B931] px-4 text-xs font-extrabold text-[#0A2E25] shadow-sm hover:bg-[#f2ca52] sm:text-sm"
+              >
+                See £27 5-File Compliance Mega-Pack →
+              </Link>
+              <a
+                href="#cheat-sheet"
+                className="inline-flex h-11 items-center rounded-xl border border-[#0F4C3A]/30 bg-white px-4 text-xs font-bold text-[#0A2E25] hover:bg-emerald-50"
+              >
+                Or Grab Free 1-Page Printable PDF ↓
+              </a>
+            </div>
           </div>
         </div>
       )}
