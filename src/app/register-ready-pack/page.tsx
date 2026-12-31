@@ -9,7 +9,7 @@ import { site } from "@/lib/site";
 export const metadata: Metadata = {
   title: { absolute: "England Landlord Register & Compliance Pack (£27)" },
   description:
-    "11-tab Compliance Vault (3,734 formulas: PRS Register, Form 4A, EPC 2030, Rent Ledger) + 7-tab PRS Tracker + Playbook PDF + 9 Letters. £27.",
+    "6-file England PRS Mega-Pack: Offline HTML Binder App (.ics alerts, no Excel needed) + 11-tab Vault (3,734 formulas) + Playbook PDF + 9 Letters. £27.",
   alternates: { canonical: "/register-ready-pack/" },
 };
 
@@ -36,7 +36,7 @@ export default function RegisterReadyPackPage() {
       `${site.url}/images/prs-phone-scan-3step-proof.png`,
     ],
     description:
-      "Complete v2 England Landlord Compliance Mega-Pack: 11-tab Compliance Vault (3,734 zero-macro formulas covering PRS Register, Renters' Rights Act, Form 4A, Rent Ledger & EPC C 2030) + 7-tab Quick PRS Tracker + 10-page Playbook PDF + 9 Tenant Letters Pack PDF + Smartphone Paper-Scan Handbook.",
+      "Complete v3 6-File England Landlord Compliance Mega-Pack: Offline Single-File HTML PRS Readiness Binder App (no Excel needed, 1-click .ics calendar alerts & printable A4 handoff sheet) + 11-tab Compliance Vault (3,734 zero-macro formulas) + 7-tab Quick PRS Tracker + 10-page Playbook PDF + 9 Tenant Letters Pack PDF + Smartphone Paper-Scan Handbook.",
     brand: { "@type": "Brand", name: site.name },
     offers: {
       "@type": "Offer",
@@ -106,7 +106,7 @@ export default function RegisterReadyPackPage() {
         <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl bg-emerald-50 p-4">
           <div>
             <p className="text-lg font-extrabold text-[#0A2E25]">One-Off Download: {site.product.priceLabel}</p>
-            <p className="text-xs text-slate-600">Works in Microsoft Excel (Mac/Windows) &amp; Free Google Sheets · Zero Macros</p>
+            <p className="text-xs text-slate-600">Includes Offline HTML App (No Excel Needed!) + Excel &amp; Free Google Sheets · Zero Macros</p>
           </div>
           {hasCheckout ? (
             <a
@@ -169,8 +169,12 @@ export default function RegisterReadyPackPage() {
         </div>
 
         <div className="rounded-xl border border-amber-200 bg-amber-50/60 p-4 space-y-2">
-          <p className="text-sm font-extrabold text-[#0A2E25]">Upgraded v2 Mega-ZIP — All 5 Files Included for £27 One-Off:</p>
+          <p className="text-sm font-extrabold text-[#0A2E25]">Upgraded v3 Mega-ZIP — All 6 Files Included for £27 One-Off:</p>
           <ul className="space-y-1.5 text-xs text-slate-700 sm:text-sm">
+            <li className="flex items-start gap-2">
+              <CheckCircle2 className="mt-0.5 size-4 shrink-0 text-[#0F4C3A]" aria-hidden="true" />
+              <span><strong>0. NEW! Offline Single-File HTML PRS Readiness &amp; 28-Day Binder App (.html — No Excel Required):</strong> Runs 100% locally in Chrome, Safari, or Edge on PC, Mac, iPad, or phone. Tracks unlimited England properties, live Red/Amber/Green readiness %, 28-day upload countdown, <strong>1-click .ics calendar reminder export</strong> (Apple/Google/Outlook), JSON backup/restore, and printable A4 Property Data &amp; Joint-Owner Handoff Sheets.</span>
+            </li>
             <li className="flex items-start gap-2">
               <CheckCircle2 className="mt-0.5 size-4 shrink-0 text-[#0F4C3A]" aria-hidden="true" />
               <span><strong>1. Full 11-Tab Landlord Compliance Vault (.xlsx — 3,734 verified formulas, zero macros):</strong> Traffic-light Dashboard, Properties, Tenancies (30-day deposit &amp; Info Sheet log), Compliance, 9-Region PRS Register + £65 pro-rata fee calc, EPC C 2030 Planner (£10k cap), Rent Ledger (Ground 8 3-month test), Form 4A Rent Increase Checker, and Notices Log.</span>

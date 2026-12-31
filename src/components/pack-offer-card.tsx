@@ -15,26 +15,26 @@ export function PackOfferCard({ compact = false }: { compact?: boolean }) {
         <span className="rounded-full bg-[#E8B931] px-3 py-1 text-xs font-extrabold text-[#0A2E25]">
           {site.product.launchBadge}
         </span>
-        <span className="text-xs text-emerald-100/80">Excel &amp; Free Google Sheets · Zero Macros</span>
+        <span className="text-xs text-emerald-100/80">Offline HTML App (No Excel Needed) + Excel &amp; Google Sheets</span>
       </div>
 
       <h2 className="mt-3 text-xl font-extrabold tracking-tight sm:text-2xl">
-        {site.product.name} — Now Upgraded With the Full 11-Tab Compliance Vault, Playbook PDF &amp; 9 Letters!
+        {site.product.name} — Now a 6-File Mega-Pack Including the Offline HTML Binder + 1-Click .ICS Alerts!
       </h2>
       <p className="mt-2 text-sm leading-relaxed text-emerald-100/90">
-        Free deadline checkers tell you <em>when</em> your region closes. This 5-file UK landlord bundle organises your
-        PRS Register deadlines, 28-day updates, Renters&apos; Rights Act checklists, Form 4A rent increases, EPC C 2030
-        budget, and tenant letters in one calm, zero-subscription download.
+        Free deadline checkers tell you <em>when</em> your region closes. This 6-file UK landlord bundle works on any
+        PC, Mac, or iPad (even without Excel) — organising your PRS Register deadlines, 28-day updates, certificate
+        expiries, Form 4A rent increases, EPC C 2030 budget, and 9 tenant letters in one zero-subscription download.
       </p>
 
       <ul className="mt-4 grid gap-2 text-xs text-emerald-50 sm:grid-cols-2 sm:text-sm">
         <li className="flex items-start gap-2">
           <CheckCircle2 className="mt-0.5 size-4 shrink-0 text-[#E8B931]" aria-hidden="true" />
-          <span><strong>11-Tab Compliance Vault (3,734 formulas)</strong> + Quick 7-Tab PRS Tracker (Excel &amp; Google Sheets)</span>
+          <span><strong>NEW Offline Single-File HTML Binder App:</strong> 28-day countdown, 1-click <code>.ics</code> calendar alerts (Apple/Google/Outlook) &amp; printable A4 handoff sheet (no Excel needed)</span>
         </li>
         <li className="flex items-start gap-2">
           <CheckCircle2 className="mt-0.5 size-4 shrink-0 text-[#E8B931]" aria-hidden="true" />
-          <span>Live 28-Day Rule, Gas/EICR/EPC expiry, Form 4A checker &amp; EPC C 2030 £10k cap planner</span>
+          <span><strong>11-Tab Compliance Vault (3,734 formulas)</strong> + Quick 7-Tab PRS Tracker (Excel &amp; Google Sheets, zero macros)</span>
         </li>
         <li className="flex items-start gap-2">
           <CheckCircle2 className="mt-0.5 size-4 shrink-0 text-[#E8B931]" aria-hidden="true" />

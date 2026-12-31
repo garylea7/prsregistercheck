@@ -215,15 +215,16 @@ export function PostcodeCheckerTool({ compact = false }: { compact?: boolean }) 
               Get Ready Before {activeRegion.endLabel} (Zero Monthly Subscriptions)
             </p>
             <p className="text-xs leading-relaxed text-slate-700 sm:text-sm">
-              Want every {activeRegion.name} deadline, certificate expiry, 28-day clock, Form 4A rent check, EPC C 2030
-              cap, and 9 tenant letters organised in 10 minutes?
+              Want every {activeRegion.name} deadline, certificate expiry, 28-day clock, 1-click calendar alerts, Form 4A
+              check, EPC C 2030 cap, and 9 tenant letters organised in 10 minutes — with an{" "}
+              <strong>offline HTML binder (no Excel needed)</strong> plus full Excel workbooks?
             </p>
             <div className="flex flex-wrap items-center gap-2.5 pt-0.5">
               <Link
                 href="/register-ready-pack/"
                 className="inline-flex h-11 items-center rounded-xl bg-[#E8B931] px-4 text-xs font-extrabold text-[#0A2E25] shadow-sm hover:bg-[#f2ca52] sm:text-sm"
               >
-                See £27 5-File Compliance Mega-Pack →
+                See £27 6-File Compliance Mega-Pack →
               </Link>
               <a
                 href="#cheat-sheet"
