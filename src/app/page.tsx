@@ -4,6 +4,7 @@ import { Calculator, Clock, FileCheck2, HelpCircle, ShieldCheck } from "lucide-r
 import { CheatSheetSignupBox } from "@/components/cheat-sheet-signup-box";
 import { PackOfferCard } from "@/components/pack-offer-card";
 import { PostcodeCheckerTool } from "@/components/postcode-checker-tool";
+import { PrsGuidedHelper } from "@/components/prs-guided-helper";
 import { YouTubeEmbed } from "@/components/youtube-embed";
 import { PRS_REGIONS } from "@/lib/prs-rules";
 import { site } from "@/lib/site";
@@ -149,12 +150,15 @@ export default function HomePage() {
             className="rounded-2xl border border-[#0F4C3A]/30 bg-emerald-50/70 p-5 shadow-xs transition hover:border-[#0F4C3A] hover:shadow-md"
           >
             <FileCheck2 className="size-5 text-[#0F4C3A]" aria-hidden="true" />
-            <h2 className="mt-3 text-base font-bold text-[#0A2E25]">£27 Register-Ready Pack</h2>
+            <h2 className="mt-3 text-base font-bold text-[#0A2E25]">£27 6-File Mega-Pack</h2>
             <p className="mt-1 text-xs leading-relaxed text-slate-700">
-              7-tab Excel/Google Sheets 28-day &amp; expiry tracker + plain-English edge-case handbook.
+              Offline HTML Binder App (.ics alerts, no Excel needed) + 11-tab Vault + Playbook &amp; 9 Letters.
             </p>
           </Link>
         </section>
+
+        {/* Calm Step-by-Step Guided Helper (Accessible + UK Read Aloud) */}
+        <PrsGuidedHelper />
 
         {/* Official 9-Region Rollout Schedule */}
         <section className="rounded-2xl border border-slate-200 bg-white p-6 shadow-xs">

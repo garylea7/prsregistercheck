@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { ShieldCheck } from "lucide-react";
+import { AccessibilityToolbar } from "@/components/accessibility-toolbar";
 import { site } from "@/lib/site";
 
 export function SiteChrome({ children }: { children: React.ReactNode }) {
@@ -15,6 +16,12 @@ export function SiteChrome({ children }: { children: React.ReactNode }) {
 
   return (
     <div className="flex min-h-screen flex-col">
+      <a
+        href="#main"
+        className="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-50 focus:rounded-lg focus:bg-[#E8B931] focus:px-4 focus:py-2 focus:text-sm focus:font-extrabold focus:text-[#0A2E25]"
+      >
+        Skip to main content
+      </a>
       <header className="sticky top-0 z-40 border-b border-emerald-950/15 bg-[#0A2E25] text-white">
         <div className="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-3 px-4 py-3.5 sm:px-6">
           <Link href="/" className="flex items-center gap-2 font-bold tracking-tight text-white">
@@ -51,11 +58,12 @@ export function SiteChrome({ children }: { children: React.ReactNode }) {
             >
               £27 Pack
             </Link>
+            <AccessibilityToolbar />
           </nav>
         </div>
       </header>
 
-      <main className="flex-1">{children}</main>
+      <main id="main" className="flex-1">{children}</main>
 
       <footer className="mt-16 border-t border-slate-200 bg-[#0A2E25] text-emerald-100/90">
         <div className="mx-auto max-w-5xl space-y-6 px-4 py-10 text-xs sm:px-6">
