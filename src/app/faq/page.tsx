@@ -5,9 +5,9 @@ import { PackOfferCard } from "@/components/pack-offer-card";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: { absolute: "England Landlord Register FAQ (15 GOV.UK Answers 2027)" },
+  title: { absolute: "England Landlord Register FAQ (17 GOV.UK Answers 2027)" },
   description:
-    "15 plain-English GOV.UK answers on England's PRS Database: regional deadlines, £65 pro-rata fee, 28-day rule, fines, HMOs, and joint owners.",
+    "17 GOV.UK answers on England's PRS Database: privacy & public details, deadlines, £65 pro-rata fee, 28-day rule, fines, HMOs & joint owners.",
   alternates: { canonical: "/faq/" },
 };
 
@@ -27,6 +27,8 @@ const ALL_FAQS = [
   { q: "Do HMO landlords pay £65 per bedroom?", a: "No. GOV.UK confirms a licensed HMO needs one single registration and one £65 fee covering the entire property." },
   { q: "What if I only have paper certificates or no computer?", a: "Scan multi-page paper certificates free to PDF on iPhone (Apple Notes) or Android (Google Drive), OR call MHCLG on 030 3444 7000 (Mon–Fri 9am–6pm) for an official postal paper application form." },
   { q: "Do lodgers or granny annexes have to register?", a: "Lodgers living in your own home under a licence are excluded; a self-contained granny annex let separately on an assured tenancy must be registered." },
+  { q: "Will my home address, phone number, email, or date of birth be made public?", a: "No. GOV.UK confirms that private residential addresses, phone numbers, email addresses, and dates of birth will not be published publicly. Review what personal contact details appear on uploaded safety certificates, and take independent legal advice if you have personal safety concerns." },
+  { q: "When do court possession-order restrictions for unregistered landlords start?", a: "GOV.UK's third-party guidance confirms the requirement to be registered before a court can issue a possession order starts from winter 2027 — not March 2027. Near-term spring 2027 enforcement risk is local council civil penalties up to £7,000 (or up to £40,000 / prosecution for knowingly false info or repeated breaches)." },
 ];
 
 const FAQ_SCHEMA = {
@@ -44,7 +46,7 @@ export default function FaqPage() {
     <article className="mx-auto max-w-3xl space-y-7 px-4 py-10 sm:px-6 sm:py-14">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(FAQ_SCHEMA) }} />
       <header className="space-y-2">
-        <p className="text-xs font-bold tracking-wider text-[#0F4C3A] uppercase">15 Verified GOV.UK Answers</p>
+        <p className="text-xs font-bold tracking-wider text-[#0F4C3A] uppercase">17 Verified GOV.UK Answers</p>
         <h1 className="text-3xl font-extrabold tracking-tight text-[#0A2E25] sm:text-4xl">
           England Landlord Register (PRS Database) FAQ
         </h1>

@@ -33,12 +33,16 @@ const HOME_FAQS = [
     a: "If you submit a property registration without every document to hand, you have 28 days to upload Gas Safety, EICR, EPC, licence, and tenancy details — or your entry may be deactivated. You also have 28 days to report any future change or certificate renewal (updates cost £0).",
   },
   {
-    q: "Do silent joint owners or Limited Companies have to register?",
-    a: "Yes to both. GOV.UK states every co-owner entitled to possession must register as a joint landlord even if not named on the tenancy agreement. Limited Companies (SPVs), trusts, charities, and LLPs must register as Organisation Landlords — and require a separate GOV.UK One Login from any personal landlord account.",
+    q: "Do silent joint owners or Limited Companies have to register — and do joint owners pay twice?",
+    a: "Yes, every co-owner entitled to possession must register as a joint landlord even if not named on the tenancy agreement — but you only pay ONE £65 property fee per property (not two). Limited Companies (SPVs), trusts, charities, and LLPs must register as Organisation Landlords using a separate GOV.UK One Login.",
   },
   {
-    q: "What are the fines for missing the deadline or breaking the 28-day rule?",
-    a: "Local authorities can issue civil penalties up to £7,000 for failing to register, and up to £40,000 (or criminal prosecution) for false/misleading information or repeated breaches. Tenants can also apply for Rent Repayment Orders once their region opens.",
+    q: "Will my home address, phone number, email, or date of birth be made public on the PRS Database?",
+    a: "No. GOV.UK confirms that a landlord's private residential address, telephone number, email address, and date of birth will not be shared on the public-facing database. Check what contact details appear on uploaded safety certificates, and seek independent legal advice for personal safety cases.",
+  },
+  {
+    q: "What are the fines for missing the deadline — and when do possession restrictions start?",
+    a: "Local authorities can issue civil penalties up to £7,000 for failing to register, and up to £40,000 (or criminal prosecution) for knowingly or recklessly giving false information or repeated breaches. GOV.UK's third-party guidance confirms court possession-order restrictions for unregistered properties start from winter 2027 (not March 2027).",
   },
 ];
 
