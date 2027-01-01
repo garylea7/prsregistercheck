@@ -10,5 +10,18 @@ export const metadata: Metadata = {
 };
 
 export default function Page() {
-  return <GuidePageView guide={guide} />;
+  return (
+    <GuidePageView
+      guide={guide}
+      video={{
+        videoId: "SBvXGRY9lTs",
+        title: "England Landlord Register 2027: Is Your Home Address Public? + Joint Owners",
+        description:
+          "51-second British-voiced plain-English briefing answering the #1 and #2 England PRS Database questions: private home address, phone, email, and DOB are NOT published publicly, and silent joint owners/spouses must register individually while paying only ONE £65 property fee.",
+        uploadDate: "2027-01-01T17:37:00Z",
+        durationIso: "PT51S",
+        heading: "Watch: 51-Second Answer — Privacy Rules & Joint Owners (One £65 Fee)",
+      }}
+    />
+  );
 }
