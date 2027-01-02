@@ -198,6 +198,25 @@ export default function RegisterReadyPackPage() {
           </ul>
         </div>
 
+        <div className="grid gap-4 sm:grid-cols-2">
+          <div className="rounded-xl border border-emerald-200 bg-emerald-50/60 p-4 space-y-2">
+            <h2 className="text-sm font-extrabold text-[#0A2E25]">Who This £27 Pack Is For</h2>
+            <ul className="space-y-1 text-xs leading-relaxed text-slate-700">
+              <li>• Private landlords in England (1–25 properties, solo, joint owners, or Ltd SPVs) preparing for their 2027 GOV.UK regional deadline.</li>
+              <li>• Landlords who want to stay inside the 28-day certificate upload rule with 1-click phone calendar alerts and zero monthly subscriptions.</li>
+              <li>• Anyone who prefers a calm offline HTML binder (no Excel needed) OR full Excel/Google Sheets workbooks.</li>
+            </ul>
+          </div>
+          <div className="rounded-xl border border-slate-200 bg-slate-50 p-4 space-y-2">
+            <h2 className="text-sm font-extrabold text-slate-900">Who This Pack Is NOT For</h2>
+            <ul className="space-y-1 text-xs leading-relaxed text-slate-700">
+              <li>• Landlords whose properties are only in Wales (Rent Smart Wales), Scotland, or Northern Ireland.</li>
+              <li>• Resident landlords who only have a lodger living in their own home under an excluded licence.</li>
+              <li>• Anyone seeking formal legal representation, solicitor advice, or a done-for-you GOV.UK filing service (landlords must register &amp; pay £65 directly on GOV.UK).</li>
+            </ul>
+          </div>
+        </div>
+
         <p className="text-xs text-slate-500">
           {site.disclaimer} Want to check your regional dates first?{" "}
           <Link href="/" className="font-semibold text-[#0F4C3A] underline">

@@ -42,6 +42,14 @@ const HOME_FAQS = [
     a: "No. GOV.UK confirms that a landlord's private residential address, telephone number, email address, and date of birth will not be shared on the public-facing database. Check what contact details appear on uploaded safety certificates, and seek independent legal advice for personal safety cases.",
   },
   {
+    q: "Is the PRS Database the same as the England Landlord Register?",
+    a: "Yes — they are the same official GOV.UK 'Register your rental property' service introduced under the Renters' Rights Act 2025. Councils and news articles often call it the PRS Database, National Landlord Register, or England Landlord Register.",
+  },
+  {
+    q: "Can my letting agent register or pay the £65 PRS fee for me?",
+    a: "No. GOV.UK states that letting and managing agents cannot initiate registration or pay the £65 property fee on your behalf. Agents can help upload safety certificates once you start, but the landlord stays legally responsible for payment and the 28-day completion deadline.",
+  },
+  {
     q: "What are the fines for missing the deadline — and when do possession restrictions start?",
     a: "Local authorities can issue civil penalties up to £7,000 for failing to register, and up to £40,000 (or criminal prosecution) for knowingly or recklessly giving false information or repeated breaches. GOV.UK's third-party guidance confirms court possession-order restrictions for unregistered properties start from winter 2027 (not March 2027).",
   },
@@ -88,8 +96,8 @@ export default function HomePage() {
           </div>
 
           <h1 className="mt-5 text-3xl leading-tight font-extrabold tracking-tight sm:text-5xl">
-            Check Your England Landlord Register{" "}
-            <span className="text-[#E8B931]">Deadline &amp; 28-Day Rules</span>
+            England Landlord Register &amp;{" "}
+            <span className="text-[#E8B931]">PRS Deadline Checker by Postcode</span>
           </h1>
 
           <p className="mx-auto mt-4 max-w-2xl text-sm leading-relaxed text-emerald-100/90 sm:text-base">
